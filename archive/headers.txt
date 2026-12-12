@@ -1,0 +1,15 @@
+HTTP/2 200 
+content-type: application/zip
+content-length: 2811199
+server: AmazonS3
+last-modified: Fri, 13 May 2022 23:11:17 GMT
+x-amz-version-id: usvAHE2KnJvbxTxuq2jrxjiW9ttz.g.S
+accept-ranges: bytes
+date: Sat, 12 Dec 2026 19:59:04 GMT
+etag: "533bb68748d7a414b50a816704772c77"
+x-cache: Hit from cloudfront
+via: 1.1 cb85b8bb479d149507e86fccd72a892a.cloudfront.net (CloudFront)
+x-amz-cf-pop: CDG50-P5
+x-amz-cf-id: 93lu8lHBcN3dSVbi8GBDseO6ewoNTWQyDuUUS-x321OyUM-H3tp8UA==
+age: 1296
+

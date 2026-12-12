@@ -1,0 +1,285 @@
+{
+  "name": "natural-earth-populated-places",
+  "title": "Natural Earth Populated Places: World Cities, Capitals and Towns",
+  "description": "7,342 cities and towns, every national capital and most state and provincial capitals, with coordinates, names in 26 languages, Wikidata and GeoNames IDs and map ranks, from Natural Earth's 1:10m populated places layer (version 5.1.2). Nearly a fifth of the places are in the United States (769) or Russia (585), because Natural Earth picks places for their importance on a map, not their size.",
+  "status": "enriched",
+  "version": "5.1.2",
+  "keywords": [
+    "world cities",
+    "list of cities with coordinates",
+    "capital cities of the world",
+    "state and province capitals",
+    "city latitude and longitude",
+    "city names in other languages",
+    "Natural Earth populated places",
+    "cities with Wikidata IDs",
+    "map labels for cities",
+    "world towns dataset"
+  ],
+  "licenses": [
+    {
+      "name": "other-pd",
+      "title": "Public domain: \"All versions of Natural Earth raster + vector map data found on this website are in the public domain.\" (Natural Earth terms of use)",
+      "path": "https://www.naturalearthdata.com/about/terms-of-use/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Natural Earth, 1:10m Cultural Vectors, Populated Places, version 5.1.2 (ne_10m_populated_places.zip)",
+      "path": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_populated_places.zip"
+    },
+    {
+      "title": "Natural Earth: Populated Places layer page",
+      "path": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-12"
+  },
+  "resources": [
+    {
+      "name": "populated-places",
+      "path": "data/populated-places.csv",
+      "title": "Populated places: one row per place",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ne_id",
+            "type": "integer",
+            "description": "Natural Earth's stable identifier for the place. Use this, not the name, as the key."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name as Natural Earth labels it on the map (UTF-8, local spelling where usual)."
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English name."
+          },
+          {
+            "name": "name_ascii",
+            "type": "string",
+            "description": "Name without accents or non-Latin letters."
+          },
+          {
+            "name": "name_alt",
+            "type": "string",
+            "description": "Other name or spelling, where given."
+          },
+          {
+            "name": "feature_class",
+            "type": "string",
+            "description": "Kind of place, as Natural Earth classes it: Populated place, Admin-0 capital (national capital), Admin-1 capital (state or province), Admin-0 or Admin-1 region capital, Admin-0 capital alt (second capital), Scientific station, Historic place, Meteorological Station."
+          },
+          {
+            "name": "is_national_capital",
+            "type": "boolean",
+            "description": "True if Natural Earth flags the place as a national capital (200 places)."
+          },
+          {
+            "name": "capital_type",
+            "type": "string",
+            "description": "For places with more than one capital role, the role as Natural Earth gives it, cut to 15 characters in the source (e.g. \"De facto capita\", \"Legislative cap\")."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory the place is in (Natural Earth admin-0 name)."
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Natural Earth admin-0 code (mostly ISO 3166-1 alpha-3, but not always: e.g. KOS for Kosovo)."
+          },
+          {
+            "name": "iso_a2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code where Natural Earth gives one; blank otherwise."
+          },
+          {
+            "name": "sovereign",
+            "type": "string",
+            "description": "Sovereign state (differs from country for dependencies, e.g. Greenland under Denmark)."
+          },
+          {
+            "name": "sovereign_code",
+            "type": "string",
+            "description": "Natural Earth sovereign-state code."
+          },
+          {
+            "name": "admin1",
+            "type": "string",
+            "description": "State, province or other first-level division, where given."
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude, WGS84 degrees."
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude, WGS84 degrees."
+          },
+          {
+            "name": "pop_max",
+            "type": "integer",
+            "description": "Natural Earth's metropolitan population estimate, from LandScan (late 2000s) or, for about 500 of the largest cities, the UN's estimate of the time. Not a current or administrative-city figure."
+          },
+          {
+            "name": "pop_min",
+            "type": "integer",
+            "description": "Natural Earth's smaller (core or administrative) population estimate, same vintage."
+          },
+          {
+            "name": "is_megacity",
+            "type": "boolean",
+            "description": "Natural Earth's megacity flag."
+          },
+          {
+            "name": "is_world_city",
+            "type": "boolean",
+            "description": "Natural Earth's world-city flag."
+          },
+          {
+            "name": "scale_rank",
+            "type": "integer",
+            "description": "Map scale rank, 0 (shown at the smallest scale, most important) to 10. For choosing which places to draw, not a measure of size."
+          },
+          {
+            "name": "label_rank",
+            "type": "integer",
+            "description": "Label priority, lower first."
+          },
+          {
+            "name": "min_zoom",
+            "type": "number",
+            "description": "Web map zoom level from which Natural Earth suggests showing the place."
+          },
+          {
+            "name": "timezone",
+            "type": "string",
+            "description": "IANA time zone, where given."
+          },
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata item (e.g. Q1490 for Tokyo), where given."
+          },
+          {
+            "name": "geonames_id",
+            "type": "integer",
+            "description": "GeoNames identifier, where given."
+          }
+        ],
+        "primaryKey": [
+          "ne_id"
+        ]
+      }
+    },
+    {
+      "name": "place-names",
+      "path": "data/place-names.csv",
+      "title": "Place names in 26 languages",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ne_id",
+            "type": "integer",
+            "description": "Natural Earth identifier of the place (populated-places ne_id)."
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language code (ISO 639-1; zh is Simplified Chinese, zh-Hant Traditional)."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name of the place in that language, as Natural Earth gives it."
+          }
+        ],
+        "primaryKey": [
+          "ne_id",
+          "language"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "places-map",
+      "title": "Nearly a fifth of the 7,342 places are in the United States or Russia",
+      "description": "Every place in the layer by longitude and latitude. The United States (769 places) and Russia (585) are dark; Natural Earth picks places for their importance on a map, so sparsely settled countries get many small towns.",
+      "resourceName": "populated-places",
+      "specType": "plot",
+      "spec": {
+        "height": 460,
+        "marginLeft": 48,
+        "x": {
+          "domain": [
+            -180,
+            180
+          ],
+          "label": "Longitude"
+        },
+        "y": {
+          "domain": [
+            -90,
+            90
+          ],
+          "label": "Latitude",
+          "grid": true
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 1.2,
+            "fill": "#b7bcc4",
+            "stroke": "#b7bcc4",
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 1.4,
+            "fill": "#111827",
+            "stroke": "#111827",
+            "tip": false,
+            "filter": [
+              {
+                "field": "country",
+                "eq": "United States of America"
+              }
+            ]
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 1.4,
+            "fill": "#111827",
+            "stroke": "#111827",
+            "tip": false,
+            "filter": [
+              {
+                "field": "country",
+                "eq": "Russia"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
