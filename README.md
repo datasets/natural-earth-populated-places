@@ -1,4 +1,4 @@
-The places a world map labels: 7,342 cities and towns, including every national capital and most state and provincial capitals, each with coordinates, its country and province, its name in 26 languages, Wikidata and GeoNames IDs, and the ranks mapmakers use to decide which places to show at each zoom level. It is Natural Earth's 1:10m populated places layer (version 5.1.2), the public-domain base data behind countless maps, as plain CSV.
+The places a world map labels: 7,342 cities and towns, including every national capital and many state and provincial capitals, each with coordinates, its country and province, its name in 25 other languages, Wikidata and GeoNames IDs, and the ranks mapmakers use to decide which places to show at each zoom level. It is Natural Earth's 1:10m populated places layer (version 5.1.2), the public-domain base data behind countless maps, as plain CSV.
 
 ## What stands out
 
@@ -9,16 +9,17 @@ The places a world map labels: 7,342 cities and towns, including every national 
 ## Data
 
 - `data/populated-places.csv`: one row per place (7,342), keyed by Natural Earth's `ne_id`, with names, kind of place, capital flags, country, province, latitude and longitude, population estimates, map ranks, time zone and Wikidata and GeoNames IDs.
-- `data/place-names.csv`: the name of each place in 26 languages (Arabic to Vietnamese, plus Simplified and Traditional Chinese), one row per place and language (190,892 rows).
+- `data/place-names.csv`: the name of each place in 25 languages, from Arabic to Vietnamese, with two Chinese columns (`zh`, mostly Simplified, and `zh-Hant`, Traditional), one row per place and language (190,892 rows).
 
 To draw a map with fewer labels, keep places with a low `scale_rank` (0 is shown first, 10 last): 1,128 places have a rank of 4 or less.
 
 ## Caveats
 
-- **The population figures are old and are not city populations.** `pop_max` is a metropolitan estimate from late-2000s LandScan data, replaced for about 500 of the largest cities by the UN's estimate of that time (Tokyo's 35.7 million is the UN's figure for 2007). Use it to size labels, not as current data.
+- **The population figures are old and of mixed dates.** `pop_max` is a metropolitan estimate derived from LandScan, replaced for about 500 of the largest cities by the UN's estimate (Tokyo's 35.7 million is the UN's figure for 2007); a few places have been corrected since with later figures. `pop_min` is the smaller, administrative-area figure. Use them to size labels, not as current data.
 - **Not every town is here.** Many small places are left out, and coverage is deliberately uneven; this is not a list of all settlements.
+- **Source quirks are kept.** The capital flag marks 200 national capitals, while 202 places have the class "Admin-0 capital" (Juba is one with no flag); two places have `pop_min` above `pop_max`. Natural Earth's -99, 0 or -1 "none" values and empty number fields are written as blanks.
 - **Codes are Natural Earth's.** `country_code` is mostly ISO alpha-3 but not always (Kosovo is `KOS`), and borders and capitals follow Natural Earth's default point of view.
-- **Left out:** the source's per-city population series (`POP1950` to `POP2050`). Its values appear to be the UN's 2007 urbanisation estimates with shifted year labels (Tokyo's `POP2010` equals its 2007 figure, and `POP2050` matches the UN's 2025 projection), so their years cannot be trusted. Also left out: Natural Earth's LandScan area and bounding-box measures and its per-country point-of-view feature classes. All are in the original shapefile in this repository's `archive/`.
+- **Left out:** the source's per-city population series (`POP1950` to `POP2050`). Where checked, its values are the UN's World Urbanization Prospects 2007 figures under the wrong years: after 2005 the columns are one step out, because the UN's 2007 estimate sits in `POP2010` (Tokyo 35.7 million), its 2010 figure in `POP2015`, and so on to its 2025 projection in `POP2050`. Also left out: Natural Earth's LandScan area and bounding-box measures and its per-country point-of-view feature classes. All are in the original shapefile in this repository's `archive/`.
 
 ## Source and licence
 
