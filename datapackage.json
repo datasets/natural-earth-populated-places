@@ -164,7 +164,7 @@
           {
             "name": "timezone",
             "type": "string",
-            "description": "IANA time zone, where given."
+            "description": "IANA time zone, where given. 24 wrong ones are repaired; about 70 others are out of date."
           },
           {
             "name": "wikidata_id",
@@ -174,7 +174,7 @@
           {
             "name": "geonames_id",
             "type": "integer",
-            "description": "GeoNames identifier, where given."
+            "description": "GeoNames identifier, where given. 23 that pointed to a namesake elsewhere are repaired."
           }
         ],
         "primaryKey": [

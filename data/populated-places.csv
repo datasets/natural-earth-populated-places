@@ -4797,9 +4797,9 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159146025,Mayagüez,Mayagüez,Mayaguez,,Populated place,false,,Puerto Rico,PRI,PR,United States,USA,,18.201510,-67.139711,291339,78647,false,false,7,0,6.7,America/Puerto_Rico,Q632727,4566385
 1159146029,Grytviken,Grytviken,Grytviken,,Admin-1 capital,false,,South Georgia and the Islands,SGS,GS,United Kingdom,GBR,,-54.280577,-36.507989,99,99,false,false,7,0,6.1,Atlantic/South_Georgia,Q185672,3426466
 1159146031,Fox Bay,Fox Bay,Fox Bay,Fox Bay West,Populated place,false,,Falkland Islands,FLK,FK,United Kingdom,GBR,,-51.950590,-60.086963,120,60,false,false,7,0,6.1,,Q3366786,3889376
-1159146033,George Town,George Town,George Town,,Admin-0 region capital,false,,Cayman Islands,CYM,KY,United Kingdom,GBR,,19.280437,-81.329982,4268,1273,false,false,7,0,6.7,Australia/Hobart,Q172996,2165718
+1159146033,George Town,George Town,George Town,,Admin-0 region capital,false,,Cayman Islands,CYM,KY,United Kingdom,GBR,,19.280437,-81.329982,4268,1273,false,false,7,0,6.7,America/Cayman,Q172996,3580661
 1159146035,Grand Turk,Cockburn Town,Grand Turk,,Admin-0 region capital,false,,Turks and Caicos Islands,TCA,TC,United Kingdom,GBR,,21.466427,-71.135979,5801,3720,false,false,7,0,6.7,America/Grand_Turk,Q34205,3576994
-1159146037,Douglas,Douglas,Douglas,,Admin-0 region capital,false,,Isle of Man,IMN,IM,United Kingdom,GBR,,54.150427,-4.480021,35854,26218,false,false,7,0,6.7,Europe/London,Q18569,2651073
+1159146037,Douglas,Douglas,Douglas,,Admin-0 region capital,false,,Isle of Man,IMN,IM,United Kingdom,GBR,,54.150427,-4.480021,35854,26218,false,false,7,0,6.7,Europe/Isle_of_Man,Q18569,3042237
 1159146039,Neiafu,Neiafu,Neiafu,,Populated place,false,,Tonga,TON,TO,Tonga,TON,,-18.649574,-173.983293,7391,4320,false,false,7,0,6.7,Pacific/Tongatapu,Q1025393,4032420
 1159146041,Arrecife,Arrecife,Arrecife,,Populated place,false,,Spain,ESP,ES,Kingdom of Spain,ESP,,28.969049,-13.537833,52944,41421,false,false,7,0,6.1,Atlantic/Canary,Q647543,2521570
 1159146043,Boorama,Borama,Boorama,,Populated place,false,,Somaliland,SOL,,Somaliland,SOL,,9.940413,43.180041,67664,67664,false,false,7,0,6.7,,Q893092,64021
@@ -4808,7 +4808,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159146051,San Marino,San Marino,San Marino,,Admin-0 capital,true,,San Marino,SMR,SM,San Marino,SMR,,43.936096,12.441770,29579,29000,false,false,7,0,6.1,Europe/San_Marino,Q1848,3168070
 1159146053,Koror,Koror,Koror,,Admin-1 capital,false,,Palau,PLW,PW,Palau,PLW,,7.345226,134.469501,11200,11200,false,false,7,0,6.7,Pacific/Palau,Q527748,1559446
 1159146055,Willemstad,Willemstad,Willemstad,,Admin-0 region capital,false,,Curacao,CUW,CW,Kingdom of the Netherlands,NLD,,12.200430,-69.019984,146813,146813,false,false,7,0,6.7,America/Curacao,Q132679,3513090
-1159146057,Oranjestad,Oranjestad,Oranjestad,,Admin-0 region capital,false,,Aruba,ABW,AW,Kingdom of the Netherlands,NLD,,12.530384,-70.028992,68775,33000,false,false,7,0,6.7,America/Curacao,Q131243,3513426
+1159146057,Oranjestad,Oranjestad,Oranjestad,,Admin-0 region capital,false,,Aruba,ABW,AW,Kingdom of the Netherlands,NLD,,12.530384,-70.028992,68775,33000,false,false,7,0,6.7,America/Aruba,Q131243,3577154
 1159146059,Curepipe,Curepipe,Curepipe,,Populated place,false,,Mauritius,MUS,MU,Mauritius,MUS,,-20.316190,57.516634,299975,84200,false,false,7,0,6.7,Indian/Mauritius,Q1002525,934570
 1159146061,Vaduz,Vaduz,Vaduz,,Admin-0 capital,true,,Liechtenstein,LIE,LI,Liechtenstein,LIE,,47.133724,9.516670,36281,5342,false,false,7,0,6.7,Europe/Vaduz,Q1844,3042030
 1159146065,Nablus,Nablus,Nablus,,Populated place,false,,Palestine,PSX,PS,Israel,IS1,,32.221482,35.254427,215981,130326,false,false,7,0,6.7,Asia/Gaza,Q214178,282615
@@ -4948,7 +4948,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159146365,Edinburgh,Edinburgh,Edinburgh,,Admin-0 region capital,false,,United Kingdom,GBR,GB,United Kingdom,GBR,Edinburgh,55.948328,-3.219091,504966,435791,false,false,6,5,5.1,Europe/London,Q23436,2650225
 1159146367,Newcastle,Newcastle upon Tyne,Newcastle,Newcastle upon Tyne,Populated place,false,,United Kingdom,GBR,GB,United Kingdom,GBR,Tyne and Wear,55.002321,-1.601936,882000,192382,true,false,6,5,5.1,Europe/London,Q1425428,2641673
 1159146371,Liverpool,Liverpool,Liverpool,,Populated place,false,,United Kingdom,GBR,GB,United Kingdom,GBR,Merseyside,53.417948,-2.919944,811000,468945,true,false,6,5,6,Europe/London,Q24826,2644210
-1159146373,Cardiff,Cardiff,Cardiff,,Admin-0 region capital,false,,United Kingdom,GBR,GB,United Kingdom,GBR,Cardiff,51.499995,-3.225008,861400,346100,false,false,6,5,5.1,Australia/Sydney,Q10690,2172349
+1159146373,Cardiff,Cardiff,Cardiff,,Admin-0 region capital,false,,United Kingdom,GBR,GB,United Kingdom,GBR,Cardiff,51.499995,-3.225008,861400,346100,false,false,6,5,5.1,Europe/London,Q10690,2653822
 1159146375,Adapazarı,Adapazarı,Adapazari,,Populated place,false,,Turkey,TUR,TR,Turkey,TUR,Sakarya,40.799976,30.415032,260109,260109,false,false,6,5,5.1,,Q175323,752850
 1159146377,Trabzon,Trabzon,Trabzon,,Admin-1 capital,false,,Turkey,TUR,TR,Turkey,TUR,Trabzon,40.979991,39.719994,764714,230399,false,false,6,5,6,Europe/Istanbul,Q45301,738648
 1159146379,Galle,Galle,Galle,,Admin-1 capital,false,,Sri Lanka,LKA,LK,Sri Lanka,LKA,Galle,6.030005,80.240001,99478,93118,false,false,6,6,6,Asia/Colombo,Q319366,1246294
@@ -5948,7 +5948,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159148615,Tubruq,Tobruk,Tubruq,,Populated place,false,,Libya,LBY,LY,Libya,LBY,Al Butnan,32.079992,23.960026,263527,121052,false,false,6,7,6,Africa/Tripoli,Q182092,81302
 1159148617,Iraklio,Heraklion,Iraklio,Iraklion,Admin-1 capital,false,,Greece,GRC,GR,Greece,GRC,Kriti,35.325013,25.130497,137154,131654,false,false,6,6,6,Europe/Athens,Q160544,261745
 1159148621,Sukhumi,Sukhumi,Sukhumi,Sokhumi,Admin-0 region capital,false,,Georgia,GEO,GE,Georgia,GEO,Abkhazia,43.020021,41.020018,81546,70892,false,false,6,8,6,Asia/Tbilisi,Q40811,611847
-1159148623,Ṭarābulus,Tripoli,Tarabulus,Tarabulus|Tripoli,Admin-1 capital,false,,Lebanon,LBN,LB,Lebanon,LBN,North Lebanon,34.421950,35.868050,530000,192572,false,false,6,8,6,Africa/Tripoli,Q168954,2210247
+1159148623,Ṭarābulus,Tripoli,Tarabulus,Tarabulus|Tripoli,Admin-1 capital,false,,Lebanon,LBN,LB,Lebanon,LBN,North Lebanon,34.421950,35.868050,530000,192572,false,false,6,8,6,Asia/Beirut,Q168954,266826
 1159148625,Debre Markos,Debre Marqos,Debre Markos,,Admin-1 capital,false,,Ethiopia,ETH,ET,Ethiopia,ETH,Amhara,10.339975,37.720013,70758,59920,false,false,6,3,6,Africa/Addis_Ababa,Q1024659,339708
 1159148627,Dese,Dessie,Dese,,Admin-1 capital,false,,Ethiopia,ETH,ET,Ethiopia,ETH,Amhara,11.129978,39.630025,183802,136056,false,false,6,3,6,Africa/Addis_Ababa,Q755752,339219
 1159148629,Sodo,Sodo,Sodo,,Populated place,false,,Ethiopia,ETH,ET,Ethiopia,ETH,"Southern Nations, Nationalities and Peoples",6.900004,37.749985,65737,65737,false,false,6,3,6,,Q673275,328247
@@ -6154,8 +6154,8 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159149079,Tarawa,South Tarawa,Tarawa,,Admin-0 capital,true,,Kiribati,KIR,KI,Kiribati,KIR,,1.338188,173.017571,28802,22534,false,false,6,0,6,Pacific/Tarawa,Q131233,2110079
 1159149081,Tasiilaq,Tasiilaq,Tasiilaq,,Admin-1 capital,false,,Greenland,GRL,GL,Denmark,DNK,,65.601869,-37.633737,1829,1829,false,false,6,0,6,America/Godthab,Q2139799,3424607
 1159149083,Moroni,Moroni,Moroni,,Admin-0 capital,true,,Comoros,COM,KM,Comoros,COM,,-11.704158,43.240244,128698,42872,false,false,6,0,6,Indian/Comoro,Q3901,921772
-1159149085,Macau,Macau,Macau,,Admin-0 region capital,false,,Macau S.A.R,MAC,MO,China,CHN,,22.202998,113.545048,568700,568700,false,false,6,0,6,America/Fortaleza,Q14773,3395998
-1159149089,Andorra,Andorra la Vella,Andorra,,Admin-0 capital,true,,Andorra,AND,AD,Andorra,AND,,42.500001,1.516486,53998,22256,false,false,6,0,6,Europe/Madrid,Q1863,3130067
+1159149085,Macau,Macau,Macau,,Admin-0 region capital,false,,Macau S.A.R,MAC,MO,China,CHN,,22.202998,113.545048,568700,568700,false,false,6,0,6,Asia/Macau,Q14773,1821274
+1159149089,Andorra,Andorra la Vella,Andorra,,Admin-0 capital,true,,Andorra,AND,AD,Andorra,AND,,42.500001,1.516486,53998,22256,false,false,6,0,6,Europe/Andorra,Q1863,3041563
 1159149091,Savissivik,Savissivik,Savissivik,Thule,Populated place,false,,Greenland,GRL,GL,Denmark,DNK,,76.019476,-65.112481,66,66,false,false,6,0,6,,Q740795,3831146
 1159149093,Kangersuatsiaq,Kangersuatsiaq,Kangersuatsiaq,Formerly Proven,Populated place,false,,Greenland,GRL,GL,Denmark,DNK,,72.379640,-55.549119,200,186,false,false,6,0,6,,Q2086923,3421005
 1159149095,Uummannaq,Uummannaq,Uummannaq,,Populated place,false,,Greenland,GRL,GL,Denmark,DNK,,70.675023,-52.122934,1299,1299,false,false,6,0,6,,Q747898,
@@ -6711,7 +6711,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159150333,Lubango,Lubango,Lubango,,Admin-1 capital,false,,Angola,AGO,AO,Angola,AGO,Huíla,-14.910009,13.490019,125632,102541,false,false,4,6,5.6,Africa/Luanda,Q122044,3347762
 1159150335,Moçâmedes,Moçâmedes,Namibe,Namibe,Admin-1 capital,false,,Angola,AGO,AO,Angola,AGO,Namibe,-15.190043,12.160022,132900,123361,false,false,4,6,5.6,Africa/Luanda,Q221914,3347019
 1159150337,Tarija,Tarija,Tarija,,Admin-1 capital,false,,Bolivia,BOL,BO,Bolivia,BOL,Tarija,-21.516685,-64.749986,159269,151757,false,false,4,6,5.6,America/La_Paz,Q35004,3903320
-1159150339,Bridgetown,Bridgetown,Bridgetown,,Admin-0 capital,true,,Barbados,BRB,BB,Barbados,BRB,Saint Michael,13.102003,-59.616527,191152,96578,false,false,4,8,5.6,Australia/Perth,Q36168,2075807
+1159150339,Bridgetown,Bridgetown,Bridgetown,,Admin-0 capital,true,,Barbados,BRB,BB,Barbados,BRB,Saint Michael,13.102003,-59.616527,191152,96578,false,false,4,8,5.6,America/Barbados,Q36168,3374036
 1159150341,Annaba,Annaba,Annaba,,Admin-1 capital,false,,Algeria,DZA,DZ,Algeria,DZA,Annaba,36.920006,7.759981,503524,206570,false,false,4,5,5.6,Africa/Algiers,Q45942,2506999
 1159150343,Parakou,Parakou,Parakou,,Admin-1 capital,false,,Benin,BEN,BJ,Benin,BEN,Borgou,9.340010,2.620036,188853,163753,false,false,4,8,5.6,Africa/Porto-Novo,Q688324,2392204
 1159150345,Porto-Novo,Porto-Novo,Porto-Novo,,Admin-0 capital alt,false,Official capita,Benin,BEN,BJ,Benin,BEN,Ouémé,6.483311,2.616626,300000,234168,false,false,4,8,5.6,Africa/Porto-Novo,Q3799,2392087
@@ -6752,8 +6752,8 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159150425,Sittwe,Sittwe,Sittwe,,Admin-1 capital,false,,Myanmar,MMR,MM,Myanmar,MMR,Rakhine,20.139997,92.880005,179032,177743,false,false,4,5,5.6,Asia/Rangoon,Q738748,1295765
 1159150427,Bujumbura,Bujumbura,Bujumbura,,Admin-0 capital,true,,Burundi,BDI,BI,Burundi,BDI,Bujumbura Mairie,-3.376087,29.360006,331700,331700,false,false,4,8,5.6,Africa/Bujumbura,Q3854,425378
 1159150429,Pago Pago,Pago Pago,Pago Pago,,Admin-0 region capital,false,,American Samoa,ASM,AS,United States,USA,,-14.276611,-170.706645,12576,11500,false,false,4,0,5.6,Pacific/Pago_Pago,Q51678,5881576
-1159150431,Kingstown,Kingstown,Kingstown,,Admin-0 capital,true,,Saint Vincent and the Grenadines,VCT,VC,Saint Vincent and the Grenadines,VCT,,13.148279,-61.212062,49485,24518,false,false,4,0,5.1,America/New_York,Q41474,4359981
-1159150433,Castries,Castries,Castries,,Admin-0 capital,true,,Saint Lucia,LCA,LC,Saint Lucia,LCA,,14.001974,-61.000008,37963,10634,false,false,4,0,5.6,Europe/Paris,Q41699,3028258
+1159150431,Kingstown,Kingstown,Kingstown,,Admin-0 capital,true,,Saint Vincent and the Grenadines,VCT,VC,Saint Vincent and the Grenadines,VCT,,13.148279,-61.212062,49485,24518,false,false,4,0,5.1,America/St_Vincent,Q41474,3577887
+1159150433,Castries,Castries,Castries,,Admin-0 capital,true,,Saint Lucia,LCA,LC,Saint Lucia,LCA,,14.001974,-61.000008,37963,10634,false,false,4,0,5.6,America/St_Lucia,Q41699,3576812
 1159150435,Basseterre,Basseterre,Basseterre,,Admin-0 capital,true,,Saint Kitts and Nevis,KNA,KN,Saint Kitts and Nevis,KNA,,17.302031,-62.717009,21887,15500,false,false,4,0,5.6,America/St_Kitts,Q41295,3575551
 1159150439,Las Palmas,Las Palmas de Gran Canaria,Las Palmas,,Admin-1 capital,false,,Spain,ESP,ES,Kingdom of Spain,ESP,,28.099976,-15.429999,378495,350941,false,false,4,0,5.1,Atlantic/Canary,Q11974,2515270
 1159150441,Berbera,Berbera,Berbera,,Populated place,false,,Somaliland,SOL,,Somaliland,SOL,,10.435550,45.016415,242344,114470,false,false,4,0,5.6,Africa/Mogadishu,Q191718,64435
@@ -6769,7 +6769,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159150463,Kozhikode,Kozhikode,Kozhikode,,Populated place,false,,India,IND,IN,India,IND,Kerala,11.252382,75.768044,953000,439922,true,false,3,1,5,Asia/Kolkata,Q28729,1265873
 1159150465,Bhubaneswar,Bhubaneswar,Bhubaneshwar,Bhubaneswar,Admin-1 capital,false,,India,IND,IN,India,IND,Orissa,20.272374,85.825415,844000,762243,true,false,3,1,5,Asia/Kolkata,Q171771,1275817
 1159150467,Jamshedpur,Jamshedpur,Jamshedpur,,Populated place,false,,India,IND,IN,India,IND,Jharkhand,22.789481,86.195573,1300000,616338,true,false,3,1,5,Asia/Kolkata,Q200054,1269300
-1159150469,Montevideo,Montevideo,Montevideo,,Admin-0 capital,true,,Uruguay,URY,UY,Uruguay,URY,Montevideo,-34.856096,-56.172998,1513000,5324,true,false,3,8,4,America/Chicago,Q1335,5038018
+1159150469,Montevideo,Montevideo,Montevideo,,Admin-0 capital,true,,Uruguay,URY,UY,Uruguay,URY,Montevideo,-34.856096,-56.172998,1513000,5324,true,false,3,8,4,America/Montevideo,Q1335,3441575
 1159150471,Helena,Helena,Helena,,Admin-1 capital,false,,United States of America,USA,US,United States,USA,Montana,46.592749,-112.035291,38725,27340,false,false,3,1,5,America/Denver,Q38733,5656882
 1159150475,Bismarck,Bismarck,Bismarck,,Admin-1 capital,false,,United States of America,USA,US,United States,USA,North Dakota,46.808317,-100.783316,63871,56706,false,false,3,1,5,America/Chicago,Q37066,5688025
 1159150477,Boise,Boise,Boise,,Admin-1 capital,false,,United States of America,USA,US,United States,USA,Idaho,43.608590,-116.227490,338071,145987,false,false,3,1,5,America/Boise,Q35775,5586437
@@ -6836,7 +6836,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159150613,Tacna,Tacna,Tacna,,Admin-1 capital,false,,Peru,PER,PE,Peru,PER,Tacna,-18.000001,-70.250012,280098,241987,false,false,3,5,5,America/Lima,Q272795,3928128
 1159150615,Trujillo,Trujillo,Trujillo,,Admin-1 capital,false,,Peru,PER,PE,Peru,PER,La Libertad,-8.120035,-79.019968,765171,276921,false,false,3,5,4,America/Lima,Q214173,3691175
 1159150619,Ica,Ica,Ica,,Admin-1 capital,false,,Peru,PER,PE,Peru,PER,Ica,-14.067993,-75.725492,279420,246844,false,false,3,5,5,America/Lima,Q840712,3938527
-1159150621,Asunción,Asunción,Asuncion,Asuncion,Admin-0 capital,true,,Paraguay,PRY,PY,Paraguay,PRY,Asunción,-25.294457,-57.643451,1870000,11693,true,false,3,7,4,Asia/Manila,Q2933,1730025
+1159150621,Asunción,Asunción,Asuncion,Asuncion,Admin-0 capital,true,,Paraguay,PRY,PY,Paraguay,PRY,Asunción,-25.294457,-57.643451,1870000,11693,true,false,3,7,4,America/Asuncion,Q2933,3439389
 1159150623,Managua,Managua,Managua,,Admin-0 capital,true,,Nicaragua,NIC,NI,Nicaragua,NIC,Managua,12.154962,-86.270438,920000,920000,true,false,3,8,5,America/Managua,Q3274,3617763
 1159150625,Freetown,Freetown,Freetown,,Admin-0 capital,true,,Sierra Leone,SLE,SL,Sierra Leone,SLE,Western,8.471957,-13.236162,827000,13768,true,false,3,8,5,Africa/Freetown,Q3780,2408770
 1159150627,Agadez,Agadez,Agadez,,Admin-1 capital,false,,Niger,NER,NE,Niger,NER,Agadez,16.995873,7.982810,117770,88561,false,false,3,6,5,Africa/Niamey,Q320049,2447938
@@ -6880,7 +6880,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159150713,Novosibirsk,Novosibirsk,Novosibirsk,,Admin-1 capital,false,,Russia,RUS,RU,Russia,RUS,Novosibirsk,55.031906,82.958096,1389000,1037201,true,false,3,2,5,Asia/Novosibirsk,Q883,1496747
 1159150715,Mogadishu,Mogadishu,Mogadishu,Muqdisho,Admin-0 capital,true,,Somalia,SOM,SO,Somalia,SOM,Banaadir,2.068627,45.364732,1100000,875388,true,false,3,8,4,Africa/Mogadishu,Q2449,53654
 1159150717,Muscat,Muscat,Muscat,,Admin-0 capital,true,,Oman,OMN,OM,Oman,OMN,Muscat,23.613325,58.593312,734697,586861,false,false,3,8,5,Asia/Muscat,Q3826,287286
-1159150719,Colombo,Colombo,Colombo,,Admin-0 capital,true,"De facto, admin",Sri Lanka,LKA,LK,Sri Lanka,LKA,Colombo,6.931966,79.857751,217000,217000,false,false,3,6,5,America/Sao_Paulo,Q35381,3465927
+1159150719,Colombo,Colombo,Colombo,,Admin-0 capital,true,"De facto, admin",Sri Lanka,LKA,LK,Sri Lanka,LKA,Colombo,6.931966,79.857751,217000,217000,false,false,3,6,5,Asia/Colombo,Q35381,1248991
 1159150721,Cebu,Cebu City,Cebu,,Populated place,false,,Philippines,PHL,PH,Philippines,PHL,Cebu,10.321922,123.898129,815000,798634,true,false,3,5,4,Asia/Manila,Q1467,1717512
 1159150723,Iloilo,Iloilo City,Iloilo,,Populated place,false,,Philippines,PHL,PH,Philippines,PHL,Iloilo,10.705043,122.545016,387681,387681,false,false,3,5,5,Asia/Manila,Q459787,1711005
 1159150727,Davao,Davao City,Davao,,Populated place,false,,Philippines,PHL,PH,Philippines,PHL,Davao Del Sur,7.111963,125.628050,1402000,1212504,true,false,3,5,5,Asia/Manila,Q1473,1715348
@@ -6938,8 +6938,8 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159150843,Makassar,Makassar,Makassar,Kota Makassar|Ujung Pandang,Admin-1 capital,false,,Indonesia,IDN,ID,Indonesia,IDN,Sulawesi Selatan,-5.138013,119.430082,1262000,1262000,true,false,3,1,5,Asia/Makassar,Q14634,1622786
 1159150845,Lyon,Lyon,Lyon,,Admin-1 region capital,false,,France,FRA,FR,French Republic,FRA,Rhône-Alpes,45.771954,4.828085,1423000,472317,true,false,3,3,4.7,Europe/Paris,Q456,2996944
 1159150847,Quito,Quito,Quito,,Admin-0 capital,true,,Ecuador,ECU,EC,Ecuador,ECU,Pichincha,-0.213042,-78.501997,1701000,1399814,true,false,3,7,4,America/Guayaquil,Q2900,3652462
-1159150849,San José,San José,San Jose,San Jose,Admin-0 capital,true,,Costa Rica,CRI,CR,Costa Rica,CRI,San José,9.936958,-84.085997,1284000,1724,true,false,3,8,5,America/Bogota,Q3070,3669623
-1159150853,San Salvador,San Salvador,San Salvador,,Admin-0 capital,true,,El Salvador,SLV,SV,El Salvador,SLV,San Salvador,13.711948,-89.204987,1433000,2807,true,false,3,8,5,Asia/Manila,Q3110,1690681
+1159150849,San José,San José,San Jose,San Jose,Admin-0 capital,true,,Costa Rica,CRI,CR,Costa Rica,CRI,San José,9.936958,-84.085997,1284000,1724,true,false,3,8,5,America/Costa_Rica,Q3070,3621849
+1159150853,San Salvador,San Salvador,San Salvador,,Admin-0 capital,true,,El Salvador,SLV,SV,El Salvador,SLV,San Salvador,13.711948,-89.204987,1433000,2807,true,false,3,8,5,America/El_Salvador,Q3110,3583361
 1159150855,Kingston,Kingston,Kingston,,Admin-0 capital,true,,Jamaica,JAM,JM,Jamaica,JAM,Kingston,17.977077,-76.767434,937700,664973,false,false,3,8,5,America/Jamaica,Q34692,3489854
 1159150857,Cartagena,Cartagena,Cartagena,,Admin-1 capital,false,,Colombia,COL,CO,Colombia,COL,Bolívar,10.401684,-75.516339,887000,887000,true,false,3,5,5,America/Bogota,Q657461,3687238
 1159150859,Mitú,Mitú,Mitu,,Admin-1 capital,false,,Colombia,COL,CO,Colombia,COL,Vaupés,1.198311,-70.173608,5917,5917,false,false,3,5,5,America/Bogota,Q130242,3674676
@@ -6974,7 +6974,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159150925,Punta Arenas,Punta Arenas,Punta Arenas,,Admin-1 capital,false,,Chile,CHL,CL,Chile,CHL,Magallanes y Antártica Chilena,-53.164986,-70.939996,117430,95162,false,false,3,3,3,America/Santiago,Q51599,3874787
 1159150927,Iquique,Iquique,Iquique,,Admin-1 capital,false,,Chile,CHL,CL,Chile,CHL,Tarapacá,-20.249993,-70.129968,227499,218525,false,false,3,3,5,America/Santiago,Q14440,3887127
 1159150929,Antofagasta,Antofagasta,Antofagasta,,Admin-1 capital,false,,Chile,CHL,CL,Chile,CHL,Antofagasta,-23.649992,-70.400003,309832,281246,false,false,3,3,4,America/Santiago,Q3612,3899539
-1159150931,Valparaíso,Valparaíso,Valparaiso,Valparaiso,Admin-0 capital alt,false,Legislative cap,Chile,CHL,CL,Chile,CHL,Valparaíso,-33.045819,-71.622960,854000,15938,true,false,3,3,5,America/Sao_Paulo,Q33986,3445575
+1159150931,Valparaíso,Valparaíso,Valparaiso,Valparaiso,Admin-0 capital alt,false,Legislative cap,Chile,CHL,CL,Chile,CHL,Valparaíso,-33.045819,-71.622960,854000,15938,true,false,3,3,5,America/Santiago,Q33986,3868626
 1159150933,Valdivia,Valdivia,Valdivia,,Admin-1 capital,false,,Chile,CHL,CL,Chile,CHL,Los Ríos,-39.795001,-73.245023,159599,133419,false,false,3,3,4,America/Santiago,Q160687,3868707
 1159150935,Concepción,Concepción,Concepcion,,Admin-1 capital,false,,Chile,CHL,CL,Chile,CHL,Bío-Bío,-36.830014,-73.050022,889725,212003,false,false,3,3,5,America/Santiago,Q1880,3893894
 1159150937,Puerto Montt,Puerto Montt,Puerto Montt,,Admin-1 capital,false,,Chile,CHL,CL,Chile,CHL,Los Lagos,-41.469989,-72.929978,174629,160054,false,false,3,3,5,America/Santiago,Q36214,3874960
@@ -7091,10 +7091,10 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159151187,Nuku'alofa,Nuku'alofa,Nukualofa,,Admin-0 capital,true,,Tonga,TON,TO,Tonga,TON,,-21.138512,-175.220565,42620,23658,false,false,3,0,5,Pacific/Tongatapu,Q38834,4032402
 1159151189,Hargeisa,Hargeisa,Hargeysa,Hargeysa,Admin-0 capital,true,,Somaliland,SOL,,Somaliland,SOL,,9.560022,44.065310,477876,247018,false,false,3,0,5,Africa/Mogadishu,Q168652,57289
 1159151191,Victoria,Victoria,Victoria,,Admin-0 capital,true,,Seychelles,SYC,SC,Seychelles,SYC,,-4.616632,55.449990,33576,22881,false,false,3,0,5,Indian/Mahe,Q3940,241131
-1159151195,São Tomé,São Tomé,Sao Tome,,Admin-0 capital,true,,Sao Tome and Principe,STP,ST,Sao Tome and Principe,STP,,0.333402,6.733325,88219,56166,false,false,3,0,5,America/Fortaleza,Q3932,3388092
-1159151197,Apia,Apia,Apia,,Admin-0 capital,true,,Samoa,WSM,WS,Samoa,WSM,,-13.841545,-171.738642,61916,37708,false,false,3,0,5,America/Bogota,Q36260,3689793
+1159151195,São Tomé,São Tomé,Sao Tome,,Admin-0 capital,true,,Sao Tome and Principe,STP,ST,Sao Tome and Principe,STP,,0.333402,6.733325,88219,56166,false,false,3,0,5,Africa/Sao_Tome,Q3932,2410763
+1159151197,Apia,Apia,Apia,,Admin-0 capital,true,,Samoa,WSM,WS,Samoa,WSM,,-13.841545,-171.738642,61916,37708,false,false,3,0,5,Pacific/Apia,Q36260,4035413
 1159151199,Valletta,Valletta,Valletta,,Admin-0 capital,true,,Malta,MLT,MT,Malta,MLT,,35.899733,14.514711,368250,6966,false,false,3,0,5,Europe/Malta,Q23800,2562305
-1159151201,Malé,Malé,Male,,Admin-0 capital,true,,Maldives,MDV,MV,Maldives,MDV,,4.166708,73.499948,112927,103693,false,false,3,0,5,Europe/Rome,Q9347,3174186
+1159151201,Malé,Malé,Male,,Admin-0 capital,true,,Maldives,MDV,MV,Maldives,MDV,,4.166708,73.499948,112927,103693,false,false,3,0,5,Indian/Maldives,Q9347,1282027
 1159151203,Jerusalem,Jerusalem,Jerusalem,,Admin-0 capital,true,De facto capita,Israel,ISR,IL,Israel,IS1,Jerusalem,31.778408,35.206626,1029300,801000,false,false,3,0,3.7,Asia/Jerusalem,Q1218,281184
 1159151205,Praia,Praia,Praia,,Admin-0 capital,true,,Cape Verde,CPV,CV,Cape Verde,CPV,,14.916698,-23.516689,113364,88859,false,false,3,0,5,Atlantic/Cape_Verde,Q3751,3374333
 1159151207,Nassau,Nassau,Nassau,,Admin-0 capital,true,,The Bahamas,BHS,BS,"Bahamas, The",BHS,,25.083390,-77.350044,227940,160966,false,false,3,0,5,America/Nassau,Q2467,3571824
@@ -7164,7 +7164,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159151351,Frankfurt,Frankfurt,Frankfurt,Frankfurt am Main,Populated place,false,,Germany,DEU,DE,Germany,DEU,Hessen,50.099977,8.675015,2895000,679664,false,true,2,3,4,Europe/Berlin,Q1794,2925533
 1159151353,Hamburg,Hamburg,Hamburg,,Admin-1 capital,false,,Germany,DEU,DE,Germany,DEU,Hamburg,53.551971,9.998053,1757000,1739117,true,true,2,3,5,Europe/Berlin,Q1055,2911298
 1159151357,Munich,Munich,Munich,,Admin-1 capital,false,,Germany,DEU,DE,Germany,DEU,Bayern,48.131888,11.573048,1275000,1260391,true,true,2,3,4.7,Europe/Berlin,Q1726,2867714
-1159151359,Prague,Prague,Prague,,Admin-0 capital,true,,Czechia,CZE,CZ,Czechia,CZE,Prague,50.085283,14.464034,1162000,2087,true,true,2,7,4.7,America/Chicago,Q1085,4548393
+1159151359,Prague,Prague,Prague,,Admin-0 capital,true,,Czechia,CZE,CZ,Czechia,CZE,Prague,50.085283,14.464034,1162000,2087,true,true,2,7,4.7,Europe/Prague,Q1085,3067696
 1159151361,Kuwait City,Kuwait City,Kuwait City,Al Kuwayt|Kuwait,Admin-0 capital,true,,Kuwait,KWT,KW,Kuwait,KWT,Al Kuwayt,29.371664,47.976355,2063000,60064,true,false,2,8,4,Asia/Kuwait,Q35178,285787
 1159151363,Xian,Xi'an,Xian,"Xi'an, Shaanxi",Admin-1 capital,false,,China,CHN,CN,China,CHN,Shaanxi,34.276971,108.893050,4009000,3225812,true,false,2,1,3.7,Asia/Chongqing,Q5826,1790630
 1159151365,Taiyuan,Taiyuan,Taiyuan,"Taiyuan, Shanxi",Admin-1 capital,false,,China,CHN,CN,China,CHN,Shanxi,37.876958,112.543112,2913000,2722475,true,false,2,1,4,Asia/Chongqing,Q72778,1793511
@@ -7183,7 +7183,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159151395,Baotou,Baotou,Baotou,,Populated place,false,,China,CHN,CN,China,CHN,Nei Mongol,40.654153,109.820074,2036000,423329,true,false,2,1,4,Asia/Chongqing,Q569907,2038432
 1159151397,Harbin,Harbin,Harbin,Haerbin,Admin-1 capital,false,,China,CHN,CN,China,CHN,Heilongjiang,45.751930,126.648039,3621000,3229883,true,false,2,1,3.7,Asia/Harbin,Q42956,2037013
 1159151399,Sapporo,Sapporo,Sapporo,,Admin-1 region capital,false,,Japan,JPN,JP,Japan,JPN,Hokkaido,43.076925,141.338099,2544000,1861786,true,false,2,2,4,Asia/Tokyo,Q37951,2128295
-1159151401,Santo Domingo,Santo Domingo,Santo Domingo,,Admin-0 capital,true,,Dominican Republic,DOM,DO,Dominican Republic,DOM,Distrito Nacional,18.472019,-69.902031,2154000,2873,true,false,2,8,4,America/Bogota,Q34820,3668373
+1159151401,Santo Domingo,Santo Domingo,Santo Domingo,,Admin-0 capital,true,,Dominican Republic,DOM,DO,Dominican Republic,DOM,Distrito Nacional,18.472019,-69.902031,2154000,2873,true,false,2,8,4,America/Santo_Domingo,Q34820,3492908
 1159151403,Accra,Accra,Accra,,Admin-0 capital,true,,Ghana,GHA,GH,Ghana,GHA,Greater Accra,5.551981,-0.218662,2121000,1963264,true,false,2,6,4,Africa/Accra,Q3761,2306104
 1159151405,Delhi,Delhi,Delhi,,Populated place,false,,India,IND,IN,India,IND,Delhi,28.671939,77.228058,15926000,7633213,true,false,2,1,4,Asia/Kolkata,Q1353,1273294
 1159151407,Hyderabad,Hyderabad,Hyderabad,,Admin-1 capital,false,,India,IND,IN,India,IND,Telangana,17.401929,78.478008,6376000,3597816,true,false,2,1,4,Asia/Kolkata,Q1361,1269843
@@ -7267,7 +7267,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159151583,Cape Town,Cape Town,Cape Town,,Admin-0 capital,true,Legislative cap,South Africa,ZAF,ZA,South Africa,ZAF,Western Cape,-33.918065,18.433042,3215000,2432858,true,true,0,3,1.7,Africa/Johannesburg,Q5465,3369157
 1159151585,Moscow,Moscow,Moscow,,Admin-0 capital,true,,Russia,RUS,RU,Russia,RUS,Moskva,55.754110,37.613577,10452000,10452000,true,true,0,2,1.7,,Q649,524901
 1159151587,Mexico City,Mexico City,Mexico City,Ciudad de M,Admin-0 capital,true,,Mexico,MEX,MX,Mexico,MEX,Distrito Federal,19.444388,-99.132934,19028000,10811002,true,true,0,2,2.1,America/Mexico_City,Q1489,3530597
-1159151591,Lagos,Lagos,Lagos,,Admin-0 capital alt,false,Former capital,Nigeria,NGA,NG,Nigeria,NGA,Lagos,6.445208,3.389585,9466000,1536,true,true,0,2,2,Europe/Athens,Q8673,2332459
+1159151591,Lagos,Lagos,Lagos,,Admin-0 capital alt,false,Former capital,Nigeria,NGA,NG,Nigeria,NGA,Lagos,6.445208,3.389585,9466000,1536,true,true,0,2,2,Africa/Lagos,Q8673,2332459
 1159151593,Rome,Rome,Rome,,Admin-0 capital,true,,Italy,ITA,IT,Italy,ITA,Lazio,41.897902,12.481313,3339000,35452,true,true,0,3,2.7,Europe/Rome,Q220,3169070
 1159151595,Beijing,Beijing,Beijing,,Admin-0 capital,true,,China,CHN,CN,China,CHN,Beijing,39.930838,116.386340,11106000,7480601,true,true,0,1,1.7,Asia/Harbin,Q956,1816670
 1159151597,Nairobi,Nairobi,Nairobi,,Admin-0 capital,true,,Kenya,KEN,KE,Kenya,KEN,Nairobi,-1.281401,36.814711,3010000,2750547,true,true,0,5,2,Africa/Nairobi,Q3870,184745
@@ -7278,7 +7278,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159151609,Tokyo,Tokyo,Tokyo,,Admin-0 capital,true,De facto capita,Japan,JPN,JP,Japan,JPN,Tokyo,35.686963,139.749462,35676000,8336599,true,true,0,2,1.7,Asia/Tokyo,Q1490,1850147
 1159151611,Mumbai,Mumbai,Mumbai,,Admin-1 capital,false,,India,IND,IN,India,IND,Maharashtra,19.018936,72.855043,18978000,12691836,true,true,0,1,1.7,Asia/Kolkata,Q1156,1275339
 1159151613,Paris,Paris,Paris,,Admin-0 capital,true,,France,FRA,FR,French Republic,FRA,Île-de-France,48.868639,2.331390,9904000,11177,true,true,0,3,1.7,Europe/Paris,Q90,2988507
-1159151615,Santiago,Santiago,Santiago,,Admin-0 capital,true,"Official, admin",Chile,CHL,CL,Chile,CHL,Región Metropolitana de Santiago,-33.448068,-70.668987,5720000,46611,true,true,0,3,2,America/Sao_Paulo,Q2887,3449741
+1159151615,Santiago,Santiago,Santiago,,Admin-0 capital,true,"Official, admin",Chile,CHL,CL,Chile,CHL,Región Metropolitana de Santiago,-33.448068,-70.668987,5720000,46611,true,true,0,3,2,America/Santiago,Q2887,3871336
 1159151617,Kolkata,Kolkata,Kolkata,,Admin-1 capital,false,,India,IND,IN,India,IND,West Bengal,22.496915,88.322730,14787000,4631392,true,false,0,1,3.7,Asia/Kolkata,Q1348,1275004
 1159151619,Rio de Janeiro,Rio de Janeiro,Rio de Janeiro,,Admin-1 capital,false,,Brazil,BRA,BR,Brazil,BRA,Rio de Janeiro,-22.923077,-43.226967,11748000,2010175,true,true,0,1,1.7,America/Sao_Paulo,Q8678,3451190
 1159151621,São Paulo,São Paulo,Sao Paulo,Sao Paulo|Sio Paulo,Admin-1 capital,false,,Brazil,BRA,BR,Brazil,BRA,São Paulo,-23.556734,-46.626966,18845000,10021295,true,true,0,1,3,America/Sao_Paulo,Q174,3448439
@@ -7315,7 +7315,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159151691,Hamilton,Hamilton,Hamilton,,Admin-1 capital,false,,New Zealand,NZL,NZ,New Zealand,NZL,Waikato,-37.778269,175.289578,148200,148200,false,false,4,8,5,Pacific/Auckland,Q200028,2190324
 1159151693,Blenheim,Blenheim,Blenheim,,Populated place,false,,New Zealand,NZL,NZ,New Zealand,NZL,Marlborough,-41.513517,173.954958,30300,30300,false,false,4,8,5,Pacific/Auckland,Q883831,6243926
 1159151695,Dunedin,Dunedin,Dunedin,,Admin-1 capital,false,,New Zealand,NZL,NZ,New Zealand,NZL,Otago,-45.885423,170.491016,117700,117700,false,false,4,8,5,Pacific/Auckland,Q133073,2191562
-1159151699,Wellington,Wellington,Wellington,,Admin-0 capital,true,,New Zealand,NZL,NZ,New Zealand,NZL,Manawatu-Wanganui,-41.299988,174.783266,393400,393400,false,false,3,8,4,Pacific/Auckland,Q23661,2144168
+1159151699,Wellington,Wellington,Wellington,,Admin-0 capital,true,,New Zealand,NZL,NZ,New Zealand,NZL,Manawatu-Wanganui,-41.299988,174.783266,393400,393400,false,false,3,8,4,Pacific/Auckland,Q23661,2179537
 1159151701,Christchurch,Christchurch,Christchurch,,Admin-1 capital,false,,New Zealand,NZL,NZ,New Zealand,NZL,Canterbury,-43.535022,172.630023,363200,363200,false,false,3,8,4,Pacific/Auckland,Q79990,2192362
 1159151703,Auckland,Auckland,Auckland,,Admin-1 capital,false,,New Zealand,NZL,NZ,New Zealand,NZL,Auckland,-36.848055,174.763027,1377200,395982,true,true,1,8,3,Pacific/Auckland,Q37100,2193733
 1159151705,Lower Hutt,Lower Hutt,Lower Hutt,,Populated place,false,,New Zealand,NZL,NZ,New Zealand,NZL,Wellington,-41.203745,174.912312,102400,102400,false,false,8,8,7,Pacific/Auckland,Q1015681,2188164

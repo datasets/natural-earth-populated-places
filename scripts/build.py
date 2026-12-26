@@ -65,6 +65,35 @@ def code(v):
 def ident(v):
     return '' if v in ('', '0') or v.startswith('-') or set(v) == {'*'} else str(int(float(v)))
 
+# Natural Earth gives these cities the GeoNames number and time zone of a namesake elsewhere (Prague has Prague, Oklahoma).
+# The right ones, by ne_id, from GeoNames (geonames.org, CC BY 4.0), checked against Wikidata on 26 December 2026.
+PLACE_REPAIRS = {
+    1159146033: ('3580661', 'America/Cayman'),  # George Town
+    1159146037: ('3042237', 'Europe/Isle_of_Man'),  # Douglas
+    1159146057: ('3577154', 'America/Aruba'),  # Oranjestad
+    1159146373: ('2653822', 'Europe/London'),  # Cardiff
+    1159148623: ('266826', 'Asia/Beirut'),  # Ṭarābulus
+    1159149085: ('1821274', 'Asia/Macau'),  # Macau
+    1159149089: ('3041563', 'Europe/Andorra'),  # Andorra
+    1159150339: ('3374036', 'America/Barbados'),  # Bridgetown
+    1159150431: ('3577887', 'America/St_Vincent'),  # Kingstown
+    1159150433: ('3576812', 'America/St_Lucia'),  # Castries
+    1159150469: ('3441575', 'America/Montevideo'),  # Montevideo
+    1159150621: ('3439389', 'America/Asuncion'),  # Asunción
+    1159150719: ('1248991', 'Asia/Colombo'),  # Colombo
+    1159150849: ('3621849', 'America/Costa_Rica'),  # San José
+    1159150853: ('3583361', 'America/El_Salvador'),  # San Salvador
+    1159150931: ('3868626', 'America/Santiago'),  # Valparaíso
+    1159151195: ('2410763', 'Africa/Sao_Tome'),  # São Tomé
+    1159151197: ('4035413', 'Pacific/Apia'),  # Apia
+    1159151201: ('1282027', 'Indian/Maldives'),  # Malé
+    1159151359: ('3067696', 'Europe/Prague'),  # Prague
+    1159151401: ('3492908', 'America/Santo_Domingo'),  # Santo Domingo
+    1159151615: ('3871336', 'America/Santiago'),  # Santiago
+    1159151699: ('2179537', 'Pacific/Auckland'),  # Wellington
+    1159151591: (None, 'Africa/Lagos'),  # Lagos: only the time zone was wrong (Europe/Athens)
+}
+
 rows.sort(key=lambda r: int(float(r['NE_ID'])))
 out = []
 for r in rows:
@@ -96,6 +125,12 @@ for r in rows:
         'wikidata_id': r['WIKIDATAID'],
         'geonames_id': ident(r['GEONAMESID']),
     })
+
+for r in out:
+    if r['ne_id'] in PLACE_REPAIRS:
+        g, z = PLACE_REPAIRS.pop(r['ne_id'])
+        r['geonames_id'], r['timezone'] = g or r['geonames_id'], z
+assert not PLACE_REPAIRS, 'a repaired place is no longer in the file'
 
 os.makedirs('data', exist_ok=True)
 assert not [r for r in out if '?' in r['admin1']], 'broken letters left in admin1'
