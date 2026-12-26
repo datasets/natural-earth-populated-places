@@ -13,6 +13,45 @@ with zipfile.ZipFile(ZIP) as z, tempfile.TemporaryDirectory() as tmp:
     z.extract('ne_10m_populated_places.dbf', tmp)
     fields, rows = read_dbf(os.path.join(tmp, 'ne_10m_populated_places.dbf'))
 
+# Province names whose letters were lost in Natural Earth's own file ('?' for a Vietnamese or Azerbaijani letter); repaired here.
+ADMIN1_REPAIRS = {
+    'L?ng Son': 'Lạng Sơn',
+    'Ðông B?c': 'Đông Bắc',
+    'H?i Duong': 'Hải Dương',
+    'Qu?ng Tr?': 'Quảng Trị',
+    'Ð?ng Tháp': 'Đồng Tháp',
+    'B?n Tre': 'Bến Tre',
+    'Cao B?ng': 'Cao Bằng',
+    'G?d?b?y': 'Gədəbəy',
+    'Q?b?l?': 'Qəbələ',
+    'G?nc?': 'Gəncə',
+    'Qu?ng Ninh': 'Quảng Ninh',
+    'Phú Th?': 'Phú Thọ',
+    'B?c Giang': 'Bắc Giang',
+    'Lâm Ð?ng': 'Lâm Đồng',
+    'Ninh Thu?n': 'Ninh Thuận',
+    'BNnh Phu?c': 'Bình Phước',
+    'Qu?ng Nam': 'Quảng Nam',
+    'Qu?ng Ngãi': 'Quảng Ngãi',
+    'Bà R?a - Vung Tàu': 'Bà Rịa - Vũng Tàu',
+    'Bình Thu?n': 'Bình Thuận',
+    'B?c Liêu': 'Bạc Liêu',
+    'Ãstfold': 'Østfold',
+    '?li Bayramli': 'Əli Bayramlı',
+    'S?ki': 'Şəki',
+    'Z?ngilan': 'Zəngilan',
+    'Nam n?nh': 'Nam Định',
+    'Ngh? An': 'Nghệ An',
+    'Qu?ng Bình': 'Quảng Bình',
+    'Bình Ð?nh': 'Bình Định',
+    'Th?a Thiên - Hu?': 'Thừa Thiên - Huế',
+    'Ðông Nam B?': 'Đông Nam Bộ',
+    'd?ng b?ng sông C?u Long': 'Đồng bằng sông Cửu Long',
+    'Ðà N?ng': 'Đà Nẵng',
+    'H? Chí Minh city': 'Hồ Chí Minh city',
+    'Vi?n Bi': 'Điện Biên',
+}
+
 def num(v):
     """DBF numerics: drop a trailing .0; -99 (Natural Earth's 'none') and ** (a DBF null) are blank."""
     if v in ('', '-99', '-99.0') or set(v) == {'*'}:
@@ -24,7 +63,7 @@ def code(v):
     return '' if v in ('', '-99') else v
 
 def ident(v):
-    return '' if v in ('', '0', '-1', '-99') or set(v) == {'*'} else str(int(float(v)))
+    return '' if v in ('', '0') or v.startswith('-') or set(v) == {'*'} else str(int(float(v)))
 
 rows.sort(key=lambda r: int(float(r['NE_ID'])))
 out = []
@@ -43,7 +82,7 @@ for r in rows:
         'iso_a2': code(r['ISO_A2']),
         'sovereign': r['SOV0NAME'],
         'sovereign_code': code(r['SOV_A3']),
-        'admin1': r['ADM1NAME'],
+        'admin1': ADMIN1_REPAIRS.get(r['ADM1NAME'], r['ADM1NAME']),
         'latitude': r['LATITUDE'],
         'longitude': r['LONGITUDE'],
         'pop_max': num(r['POP_MAX']),
@@ -59,6 +98,7 @@ for r in rows:
     })
 
 os.makedirs('data', exist_ok=True)
+assert not [r for r in out if '?' in r['admin1']], 'broken letters left in admin1'
 with open('data/populated-places.csv', 'w', newline='', encoding='utf-8') as f:
     w = csv.DictWriter(f, fieldnames=list(out[0]), lineterminator='\n')
     w.writeheader()

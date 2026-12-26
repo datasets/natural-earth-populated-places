@@ -18,22 +18,22 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159112893,Monastir,Monastir,Monastir,,Admin-1 capital,false,,Tunisia,TUN,TN,Tunisia,TUN,Monastir,35.730702,10.767295,71546,41400,false,false,10,7,7,,Q208715,2473493
 1159112913,Zaghouan,Zaghouan,Zaghouan,,Admin-1 capital,false,,Tunisia,TUN,TN,Tunisia,TUN,Zaghouan,36.399996,10.146997,16911,16911,false,false,10,7,9,Africa/Tunis,Q12912434,2464041
 1159112935,Tây Ninh,Tây Ninh,Tay Ninh,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Tây Ninh,11.322999,106.147000,126370,126370,false,false,10,5,8,Asia/Ho_Chi_Minh,Q130391,1566559
-1159112955,Luan Chau,Luan Chau,Luan Chau,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Vi?n Bi,21.740004,103.343005,7335,7335,false,false,10,5,8,,,
-1159112975,Bắc Kạn,Bắc Kạn,Bac Kan,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Ðông B?c,22.133333,105.833333,29227,29227,false,false,10,5,9,Asia/Ho_Chi_Minh,Q75700,1591538
-1159112987,Lạng Sơn,Lạng Sơn,Lang Son,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,L?ng Son,21.845997,106.757002,148000,148000,false,false,10,5,9,Asia/Ho_Chi_Minh,Q33383,1576633
+1159112955,Luan Chau,Luan Chau,Luan Chau,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Điện Biên,21.740004,103.343005,7335,7335,false,false,10,5,8,,,
+1159112975,Bắc Kạn,Bắc Kạn,Bac Kan,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Đông Bắc,22.133333,105.833333,29227,29227,false,false,10,5,9,Asia/Ho_Chi_Minh,Q75700,1591538
+1159112987,Lạng Sơn,Lạng Sơn,Lang Son,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Lạng Sơn,21.845997,106.757002,148000,148000,false,false,10,5,9,Asia/Ho_Chi_Minh,Q33383,1576633
 1159113001,Sơn La,Sơn La,Son La,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Son La,21.328002,103.910005,19054,19054,false,false,10,5,8,Asia/Ho_Chi_Minh,Q33415,1567681
 1159113019,Tuyên Quang,Tuyên Quang,Tuyen Quang,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Tuyên Quang,21.817998,105.211000,36430,36430,false,false,10,5,9,Asia/Ho_Chi_Minh,Q33389,1563287
 1159113041,Yên Bái,Yên Bái,Yen Bai,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Yên Bái,21.705003,104.875003,96540,96540,false,false,10,5,8,Asia/Ho_Chi_Minh,Q26019,1560349
-1159113057,Hai Duong,Hải Dương,Hai Duong,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,H?i Duong,20.942001,106.331005,58030,58030,false,false,10,5,9,Asia/Ho_Chi_Minh,Q36354,1581326
+1159113057,Hai Duong,Hải Dương,Hai Duong,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Hải Dương,20.942001,106.331005,58030,58030,false,false,10,5,9,Asia/Ho_Chi_Minh,Q36354,1581326
 1159113073,Thái Bình,Thái Bình,Thai Binh,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,ThMi Bmnh,20.450304,106.333030,210000,210000,false,false,10,5,8,,Q36497,1566346
 1159113089,Tuy Hòa,Tuy Hòa,Tuy Hoa,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Phú Yên,13.082004,109.315999,69596,69596,false,false,10,5,7,Asia/Ho_Chi_Minh,Q35747,1563281
 1159113099,Thu Dau Mot,Thủ Dầu Một,Thu Dau Mot,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Bình Duong,10.969074,106.652746,244277,244277,false,false,10,5,9,Asia/Ho_Chi_Minh,Q524553,1565022
-1159113119,Đông Hà,Đông Hà,Dong Ha,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Qu?ng Tr?,16.849998,107.133301,17662,17662,false,false,10,5,9,Asia/Ho_Chi_Minh,Q33343,1582926
-1159113135,Cao Lãnh,Cao Lãnh,Cao Lanh,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Ð?ng Tháp,10.467000,105.635998,149837,149837,false,false,10,5,9,Asia/Ho_Chi_Minh,Q35656,1586151
-1159113149,Truc Giang,Bến Tre,Truc Giang,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,B?n Tre,10.234998,106.374997,59442,59442,false,false,10,5,8,Asia/Ho_Chi_Minh,Q36635,1587976
+1159113119,Đông Hà,Đông Hà,Dong Ha,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Quảng Trị,16.849998,107.133301,17662,17662,false,false,10,5,9,Asia/Ho_Chi_Minh,Q33343,1582926
+1159113135,Cao Lãnh,Cao Lãnh,Cao Lanh,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Đồng Tháp,10.467000,105.635998,149837,149837,false,false,10,5,9,Asia/Ho_Chi_Minh,Q35656,1586151
+1159113149,Truc Giang,Bến Tre,Truc Giang,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Bến Tre,10.234998,106.374997,59442,59442,false,false,10,5,8,Asia/Ho_Chi_Minh,Q36635,1587976
 1159113161,Tra Vinh,Trà Vinh,Tra Vinh,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,TrM Vinh,9.934002,106.334002,131360,131360,false,false,10,5,8,,Q36136,1563926
 1159113175,Vĩnh Long,Vĩnh Long,Vinh Long,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Vinh Long,10.256004,105.964003,103314,103314,false,false,10,5,9,Asia/Ho_Chi_Minh,Q34789,1562693
-1159113189,Cao Bằng,Cao Bằng,Cao Bang,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Cao B?ng,22.663998,106.268005,41112,41112,false,false,10,5,8,Asia/Ho_Chi_Minh,Q1034096,1586185
+1159113189,Cao Bằng,Cao Bằng,Cao Bang,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Cao Bằng,22.663998,106.268005,41112,41112,false,false,10,5,8,Asia/Ho_Chi_Minh,Q1034096,1586185
 1159113205,Yoro,Yoro,Yoro,,Admin-1 capital,false,,Honduras,HND,HN,Honduras,HND,Yoro,15.059997,-87.290001,15774,15774,false,false,10,8,9,America/Tegucigalpa,Q2561180,3600195
 1159113221,La Esperanza,La Esperanza,La Esperanza,,Admin-1 capital,false,,Honduras,HND,HN,Honduras,HND,Intibucá,14.333004,-88.166700,5318,5318,false,false,10,8,9,America/Tegucigalpa,Q2561304,3607966
 1159113237,La Paz,La Paz,La Paz,,Admin-1 capital,false,,Honduras,HND,HN,Honduras,HND,La Paz,14.319999,-87.684003,17555,17555,false,false,10,8,9,America/Tegucigalpa,Q2283725,3607254
@@ -420,11 +420,11 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159120357,Ijevan,Ijevan,Ijevan,,Admin-1 capital,false,,Armenia,ARM,AM,Armenia,ARM,Tavush,40.875556,45.149167,14737,14737,false,false,10,8,7,Asia/Yerevan,Q62367,616627
 1159120381,Artashat,Artashat,Artashat,,Admin-1 capital,false,,Armenia,ARM,AM,Armenia,ARM,Ararat,39.953889,44.550556,20562,20562,false,false,10,8,9,Asia/Yerevan,Q39560,174979
 1159120397,Gavarr,Gavar,Gavarr,,Admin-1 capital,false,,Armenia,ARM,AM,Armenia,ARM,Gegharkunik,40.358889,45.126667,21680,21680,false,false,10,8,7,Asia/Yerevan,Q39565,616599
-1159120421,Gadabay,Gədəbəy,Gadabay,,Admin-1 capital,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,G?d?b?y,40.565556,45.816111,8657,8657,false,false,10,8,9,Asia/Baku,Q2352160,586573
+1159120421,Gadabay,Gədəbəy,Gadabay,,Admin-1 capital,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Gədəbəy,40.565556,45.816111,8657,8657,false,false,10,8,9,Asia/Baku,Q2352160,586573
 1159120437,Goranboy,Goranboy,Goranboy,,Admin-1 capital,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Goranboy,40.610278,46.789722,7333,7333,false,false,10,8,9,Asia/Baku,Q2352148,586430
 1159120461,Tovuz,Tovuz,Tovuz,,Admin-1 capital,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Tovuz,40.992222,45.628889,12626,12626,false,false,10,8,9,Asia/Baku,Q1026084,584821
 1159120479,Agdam,Ağdam,Agdam,,Historic place,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Tovuz,40.905278,45.556389,0,0,false,false,10,8,7,Asia/Baku,Q4056804,587381
-1159120491,Qabala,Qabala,Qabala,,Admin-1 capital,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Q?b?l?,40.981389,47.845833,11867,11867,false,false,10,8,9,Asia/Baku,Q244236,585231
+1159120491,Qabala,Qabala,Qabala,,Admin-1 capital,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Qəbələ,40.981389,47.845833,11867,11867,false,false,10,8,9,Asia/Baku,Q244236,585231
 1159120515,Oğuz,Oğuz,Oguz,,Admin-1 capital,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Oguz,41.070833,47.458333,6876,6876,false,false,10,8,7,Asia/Baku,Q1017630,585333
 1159120533,Yeghegnadzor,Yeghegnadzor,Yeghegnadzor,,Admin-1 capital,false,,Armenia,ARM,AM,Armenia,ARM,Vayots Dzor,39.761111,45.333333,8200,8200,false,false,10,8,9,Asia/Yerevan,Q39538,174710
 1159120551,Qala i Naw,Qala i Naw,Qala i Naw,Qal eh-ye Now,Admin-1 capital,false,,Afghanistan,AFG,AF,Afghanistan,AFG,Badghis,34.983000,63.133300,2997,2997,false,false,10,5,7,,Q26396,1129867
@@ -1740,7 +1740,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159132151,Gyumri,Gyumri,Gyumri,,Admin-1 capital,false,,Armenia,ARM,AM,Armenia,ARM,Shirak,40.789434,43.847494,148381,132174,false,false,8,8,7,Asia/Yerevan,Q199500,616635
 1159132155,Gent,Ghent,Gent,Gand,Admin-1 capital,false,,Belgium,BEL,BE,Belgium,BEL,East Flanders,51.029998,3.700022,444336,231493,false,false,8,8,7,Europe/Brussels,Q1296,2797656
 1159132159,Vanadzor,Vanadzor,Vanadzor,,Populated place,false,,Armenia,ARM,AM,Armenia,ARM,Lori,40.812766,44.488282,101098,77492,false,false,8,8,7,Asia/Yerevan,Q62337,616530
-1159132163,Ganca,Ganja,Ganca,,Populated place,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,G?nc?,40.684996,46.350028,303268,300131,false,false,8,8,6,Asia/Baku,Q131290,586523
+1159132163,Ganca,Ganja,Ganca,,Populated place,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Gəncə,40.684996,46.350028,303268,300131,false,false,8,8,6,Asia/Baku,Q131290,586523
 1159132169,Yevlax,Yevlakh,Yevlax,,Admin-1 capital,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Yevlax,40.617197,47.150031,53716,46312,false,false,8,8,7,Asia/Baku,Q175459,584649
 1159132173,Sumqayt,Sumqayit,Sumqayt,,Admin-1 capital,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Sumqayit,40.580015,49.629983,279159,265150,false,false,8,8,7,Asia/Baku,Q179833,584923
 1159132177,Karokh,Karukh,Karokh,,Populated place,false,,Afghanistan,AFG,AF,Afghanistan,AFG,Hirat,34.486770,62.591776,17484,11293,false,false,8,5,7,Asia/Kabul,Q6373621,1137807
@@ -2269,8 +2269,8 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159134479,Ratchaburi,Ratchaburi,Ratchaburi,,Admin-1 capital,false,,Thailand,THA,TH,Thailand,THA,Ratchaburi,13.541898,99.821545,106996,92448,false,false,7,5,8,Asia/Bangkok,Q1207138,1150954
 1159134483,Samut Prakan,Samut Prakan,Samut Prakan,,Admin-1 capital,false,,Thailand,THA,TH,Thailand,THA,Samut Prakan,13.606907,100.611471,388920,388920,false,false,7,5,8,Asia/Bangkok,Q13139252,1606590
 1159134487,Sisaket,Si Sa Ket,Sisaket,,Admin-1 capital,false,,Thailand,THA,TH,Thailand,THA,Si Sa Ket,15.120252,104.329849,44751,40961,false,false,7,5,7,Asia/Bangkok,Q1207432,1606239
-1159134493,Hong Gai,Hạ Long,Hong Gai,Hon Gai,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Qu?ng Ninh,20.960412,107.100015,172915,148066,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q36077,1580410
-1159134497,Cẩm Phả,Cẩm Phả,Cam Pha,,Populated place,false,,Vietnam,VNM,VN,Vietnam,VNM,Qu?ng Ninh,21.040433,107.320002,135477,16374,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q1031051,1586357
+1159134493,Hong Gai,Hạ Long,Hong Gai,Hon Gai,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Quảng Ninh,20.960412,107.100015,172915,148066,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q36077,1580410
+1159134497,Cẩm Phả,Cẩm Phả,Cam Pha,,Populated place,false,,Vietnam,VNM,VN,Vietnam,VNM,Quảng Ninh,21.040433,107.320002,135477,16374,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q1031051,1586357
 1159134501,Si Racha,Si Racha,Si Racha,,Populated place,false,,Thailand,THA,TH,Thailand,THA,Chon Buri,13.159028,100.928661,178916,9493,false,false,7,5,8,Asia/Bangkok,Q13409879,1606250
 1159134509,Chon Buri,Chon Buri,Chon Buri,,Admin-1 capital,false,,Thailand,THA,TH,Thailand,THA,Chon Buri,13.400408,100.999974,226618,216063,false,false,7,5,6.7,Asia/Bangkok,Q138589,1611110
 1159134513,Chanthaburi,Chanthaburi,Chanthaburi,,Admin-1 capital,false,,Thailand,THA,TH,Thailand,THA,Chanthaburi,12.613273,102.097892,99819,90082,false,false,7,5,6.7,Asia/Bangkok,Q1015899,1611269
@@ -2288,26 +2288,26 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159134569,Hoa Binh,Hòa Bình,Hoa Binh,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Hòa Bình,20.813702,105.338314,105260,99502,false,false,7,5,8,Asia/Ho_Chi_Minh,Q130324,1580830
 1159134573,Sơn Tây,Sơn Tây,Son Tay,,Populated place,false,,Vietnam,VNM,VN,Vietnam,VNM,Hà Tây,21.138179,105.505022,189547,40636,false,false,7,5,7.7,Asia/Ho_Chi_Minh,Q1365138,1567621
 1159134577,Ninh Bình,Ninh Bình,Ninh Binh,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Ninh Bmnh,20.254305,105.975020,130517,130517,false,false,7,5,8,,Q33929,1571968
-1159134583,Việt Trì,Việt Trì,Viet Tri,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Phú Th?,21.330415,105.429988,350000,260288,false,false,7,5,8,Asia/Ho_Chi_Minh,Q36082,1562820
-1159134587,Bắc Giang,Bắc Giang,Bac Giang,Phu Lang Thuong,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,B?c Giang,21.267008,106.200019,53728,53728,false,false,7,5,8,Asia/Ho_Chi_Minh,Q36736,1591527
+1159134583,Việt Trì,Việt Trì,Viet Tri,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Phú Thọ,21.330415,105.429988,350000,260288,false,false,7,5,8,Asia/Ho_Chi_Minh,Q36082,1562820
+1159134587,Bắc Giang,Bắc Giang,Bac Giang,Phu Lang Thuong,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Bắc Giang,21.267008,106.200019,53728,53728,false,false,7,5,8,Asia/Ho_Chi_Minh,Q36736,1591527
 1159134591,Nakhon Phanom,Nakhon Phanom,Nakhon Phanom,,Admin-1 capital,false,,Thailand,THA,TH,Thailand,THA,Nakhon Phanom,17.394480,104.769460,55377,34595,false,false,7,5,8,Asia/Bangkok,Q777162,1608531
 1159134595,Hà Tĩnh,Hà Tĩnh,Ha Tinh,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Ha Tinh,18.333776,105.900037,165396,165396,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q33996,1581047
 1159134601,Buon Me Thuot,Buôn Ma Thuột,Buon Me Thuot,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Dak Lak,12.667042,108.049983,349945,146975,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q33469,1586896
-1159134607,Da Lat,Da Lat,Da Lat,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Lâm Ð?ng,11.930420,108.419987,256019,131377,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q25281,1584071
-1159134611,Phan Rang,Phan Rang–Tháp Chàm,Phan Rang,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Ninh Thu?n,11.567032,108.983311,179773,91520,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q19013,1571067
-1159134617,Hon Quan,Hớn Quản,Hon Quan,,Populated place,false,,Vietnam,VNM,VN,Vietnam,VNM,BNnh Phu?c,11.650386,106.600046,40279,40279,false,false,7,5,6.7,,Q10772337,
-1159134621,Kon Tum,Kon Tum,Kon Tum,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Qu?ng Nam,14.383759,107.983321,105489,47409,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q36493,1578500
-1159134625,Quảng Ngãi,Quảng Ngãi,Quang Ngai,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Qu?ng Ngãi,15.150431,108.829987,250000,119251,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q33994,1568770
-1159134629,Quảng Trị,Quảng Trị,Quang Tri,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Qu?ng Tr?,16.750359,107.200009,72722,72722,false,false,7,5,6.7,,Q1320413,
+1159134607,Da Lat,Da Lat,Da Lat,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Lâm Đồng,11.930420,108.419987,256019,131377,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q25281,1584071
+1159134611,Phan Rang,Phan Rang–Tháp Chàm,Phan Rang,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Ninh Thuận,11.567032,108.983311,179773,91520,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q19013,1571067
+1159134617,Hon Quan,Hớn Quản,Hon Quan,,Populated place,false,,Vietnam,VNM,VN,Vietnam,VNM,Bình Phước,11.650386,106.600046,40279,40279,false,false,7,5,6.7,,Q10772337,
+1159134621,Kon Tum,Kon Tum,Kon Tum,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Quảng Nam,14.383759,107.983321,105489,47409,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q36493,1578500
+1159134625,Quảng Ngãi,Quảng Ngãi,Quang Ngai,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Quảng Ngãi,15.150431,108.829987,250000,119251,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q33994,1568770
+1159134629,Quảng Trị,Quảng Trị,Quang Tri,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Quảng Trị,16.750359,107.200009,72722,72722,false,false,7,5,6.7,,Q1320413,
 1159134635,Narathiwat,Narathiwat,Narathiwat,,Admin-1 capital,false,,Thailand,THA,TH,Thailand,THA,Narathiwat,6.431841,101.821423,68112,47771,false,false,7,5,6.7,Asia/Bangkok,Q535747,1608409
-1159134639,Vung Tau,Vũng Tàu,Vung Tau,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Bà R?a - Vung Tàu,10.355374,107.084978,248767,209683,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q21194,1562414
-1159134643,Phan Thiet,Phan Thiết,Phan Thiet,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Bình Thu?n,10.933737,108.100058,336846,160652,false,false,7,5,6.1,Asia/Ho_Chi_Minh,Q25315,1571058
+1159134639,Vung Tau,Vũng Tàu,Vung Tau,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Bà Rịa - Vũng Tàu,10.355374,107.084978,248767,209683,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q21194,1562414
+1159134643,Phan Thiet,Phan Thiết,Phan Thiet,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Bình Thuận,10.933737,108.100058,336846,160652,false,false,7,5,6.1,Asia/Ho_Chi_Minh,Q25315,1571058
 1159134647,Long Xuyen,Long Xuyên,Long Xuyen,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,An Giang,10.380386,105.420015,350000,158153,false,false,7,5,8,Asia/Ho_Chi_Minh,Q33421,1575627
 1159134653,Châu Đốc,Châu Đốc,Chau Doc,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,An Giang,10.700392,105.116674,70239,70239,false,false,7,5,8,Asia/Ho_Chi_Minh,Q373214,1585660
 1159134657,Rạch Giá,Rạch Giá,Rach Gia,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Kiên Giang,10.015395,105.091353,300000,205660,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q36093,1568510
 1159134673,Tan An,Tân An,Tan An,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Long An,10.533736,106.416698,137498,64801,false,false,7,5,8,Asia/Ho_Chi_Minh,Q25897,1567069
-1159134677,Mỹ Tho,Mỹ Tho,My Tho,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,B?n Tre,10.350413,106.350035,124143,122310,false,false,7,5,8,Asia/Ho_Chi_Minh,Q33425,1574023
-1159134681,Bạc Liêu,Bạc Liêu,Bac Lieu,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,B?c Liêu,9.280375,105.719996,225000,150000,false,false,7,5,8,Asia/Ho_Chi_Minh,Q36142,1591474
+1159134677,Mỹ Tho,Mỹ Tho,My Tho,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Bến Tre,10.350413,106.350035,124143,122310,false,false,7,5,8,Asia/Ho_Chi_Minh,Q33425,1574023
+1159134681,Bạc Liêu,Bạc Liêu,Bac Lieu,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Bạc Liêu,9.280375,105.719996,225000,150000,false,false,7,5,8,Asia/Ho_Chi_Minh,Q36142,1591474
 1159134685,Cà Mau,Cà Mau,Ca Mau,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Cà Mau,9.177358,105.150005,356636,204895,false,false,7,5,6.7,Asia/Ho_Chi_Minh,Q25262,1586443
 1159134691,Sóc Trăng,Sóc Trăng,Soc Trang,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Sóc Trang,9.603741,105.980032,300000,173922,false,false,7,5,8,Asia/Ho_Chi_Minh,Q33418,1567788
 1159134695,Ha Giang,Hà Giang,Ha Giang,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Hà Giang,22.833657,104.983349,38362,32690,false,false,7,5,6.1,Asia/Ho_Chi_Minh,Q36519,1581349
@@ -2663,7 +2663,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159136323,Ålesund,Ålesund,Alesund,,Populated place,false,,Norway,NOR,NO,Kingdom of Norway,NOR,MOre og Romsdal,62.545419,6.388023,47772,42982,false,false,7,7,6.7,,Q62266,3163392
 1159136329,Sandnes,Sandnes,Sandnes,,Populated place,false,,Norway,NOR,NO,Kingdom of Norway,NOR,Rogaland,58.845412,5.690030,46911,46911,false,false,7,7,6.7,,Q27587,6453393
 1159136333,Drammen,Drammen,Drammen,,Admin-1 capital,false,,Norway,NOR,NO,Kingdom of Norway,NOR,Buskerud,59.757243,10.190737,90722,80153,false,false,7,7,6.1,Europe/Oslo,Q26525,3159016
-1159136337,Moss,Moss,Moss,,Admin-1 capital,false,,Norway,NOR,NO,Kingdom of Norway,NOR,Ãstfold,59.436978,10.669157,36901,34492,false,false,7,7,6.7,Europe/Oslo,Q109021,3145375
+1159136337,Moss,Moss,Moss,,Admin-1 capital,false,,Norway,NOR,NO,Kingdom of Norway,NOR,Østfold,59.436978,10.669157,36901,34492,false,false,7,7,6.7,Europe/Oslo,Q109021,3145375
 1159136341,Steinkjer,Steinkjer,Steinkjer,,Admin-1 capital,false,,Norway,NOR,NO,Kingdom of Norway,NOR,Nord-Trøndelag,64.017060,11.500011,11274,11113,false,false,7,7,6.1,Europe/Oslo,Q110431,3136947
 1159136347,Ventspils,Ventspils,Ventspils,,Admin-1 capital,false,,Latvia,LVA,LV,Latvia,LVA,Ventspils,57.389868,21.560586,42884,42644,false,false,7,8,6.1,Europe/Riga,Q104036,454310
 1159136351,Klaipėda,Klaipėda,Klaipeda,,Admin-1 capital,false,,Lithuania,LTU,LT,Lithuania,LTU,Klaipedos,55.720409,21.119941,192307,190361,false,false,7,8,6.1,Europe/Vilnius,Q776965,598098
@@ -4469,12 +4469,12 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159144553,Brugge,Bruges,Brugge,Bruges,Admin-1 capital,false,,Belgium,BEL,BE,Belgium,BEL,Brugge,51.220374,3.230025,146469,116709,false,false,7,8,7,Europe/Brussels,Q12994,2800931
 1159144557,Namur,Namur,Namur,,Admin-1 capital,false,,Belgium,BEL,BE,Belgium,BEL,Namur,50.470394,4.870028,106284,88027,false,false,7,8,8,Europe/Brussels,Q134121,2790471
 1159144561,Charleroi,Charleroi,Charleroi,,Populated place,false,,Belgium,BEL,BE,Belgium,BEL,Charleroi,50.420397,4.450002,345367,200132,false,false,7,8,6.7,Europe/Brussels,Q81046,2800481
-1159144565,Şirvan,Şirvan,Shirvan,Ali Bayramli,Populated place,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,?li Bayramli,39.932303,48.920259,70684,70220,false,false,7,8,6.1,Asia/Baku,Q241116,148565
+1159144565,Şirvan,Şirvan,Shirvan,Ali Bayramli,Populated place,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Əli Bayramlı,39.932303,48.920259,70684,70220,false,false,7,8,6.1,Asia/Baku,Q241116,148565
 1159144577,Goycay,Goychay,Goycay,,Admin-1 capital,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Göyçay,40.653422,47.740590,35348,34715,false,false,7,8,6.7,Asia/Baku,Q1822209,586427
 1159144581,Lankaran,Lankaran,Lankaran,,Populated place,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Astara,38.754003,48.851064,60180,60180,false,false,7,8,6.1,,Q228811,
-1159144585,Saki,Shaki,Saki,,Admin-1 capital,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,S?ki,41.192329,47.170547,64968,62191,false,false,7,8,6.7,Asia/Baku,Q234783,585170
+1159144585,Saki,Shaki,Saki,,Admin-1 capital,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Şəki,41.192329,47.170547,64968,62191,false,false,7,8,6.7,Asia/Baku,Q234783,585170
 1159144591,Stepanakert,Stepanakert,Stepanakert,,Populated place,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Xocali,39.815643,46.751968,57473,57473,false,false,7,8,6.1,,Q129352,
-1159144595,Kapan,Kapan,Kapan,,Admin-1 capital,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Z?ngilan,39.201521,46.414986,42288,33160,false,false,7,8,6.7,Asia/Yerevan,Q31583,174875
+1159144595,Kapan,Kapan,Kapan,,Admin-1 capital,false,,Azerbaijan,AZE,AZ,Azerbaijan,AZE,Zəngilan,39.201521,46.414986,42288,33160,false,false,7,8,6.7,Asia/Yerevan,Q31583,174875
 1159144599,Balkh,Balkh,Balkh,,Populated place,false,,Afghanistan,AFG,AF,Afghanistan,AFG,Balkh,36.750120,66.899730,179969,114883,false,false,7,5,6.7,Asia/Kabul,Q182159,1147290
 1159144603,Meymaneh,Maymana,Meymaneh,,Admin-1 capital,false,,Afghanistan,AFG,AF,Afghanistan,AFG,Faryab,35.930222,64.770093,199795,199795,false,false,7,5,6.7,,Q309345,
 1159144609,Andkhvoy,Andkhoy,Andkhvoy,,Populated place,false,,Afghanistan,AFG,AF,Afghanistan,AFG,Faryab,36.931659,65.101494,71730,29208,false,false,7,5,6.1,Asia/Kabul,Q1054127,1148658
@@ -4932,9 +4932,9 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159146329,Khon Kaen,Khon Kaen,Khon Kaen,,Admin-1 capital,false,,Thailand,THA,TH,Thailand,THA,Khon Kaen,16.420043,102.830044,251056,147579,false,false,6,5,6,Asia/Bangkok,Q876526,1609776
 1159146331,Thái Nguyên,Thái Nguyên,Thai Nguyen,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Thái Nguyên,21.599959,105.830015,500000,330000,false,false,6,5,6,Asia/Ho_Chi_Minh,Q26581,1566319
 1159146335,Thanh Hóa,Thanh Hóa,Thanh Hoa,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Thanh H,19.820016,105.799991,197551,197551,false,false,6,5,6,,Q36175,1566166
-1159146337,Nam Định,Nam Định,Nam Dinh,,Populated place,false,,Vietnam,VNM,VN,Vietnam,VNM,Nam n?nh,20.420031,106.200019,243186,243186,false,false,6,5,6,,Q33682,1573517
-1159146339,Vinh,Vinh,Vinh,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Ngh? An,18.699981,105.679999,593645,435208,false,false,6,5,6,Asia/Ho_Chi_Minh,Q33428,1562798
-1159146341,Đồng Hới,Đồng Hới,Dong Hoi,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Qu?ng Bình,17.483337,106.600046,189265,31040,false,false,6,5,6,Asia/Ho_Chi_Minh,Q1877,1582886
+1159146337,Nam Định,Nam Định,Nam Dinh,,Populated place,false,,Vietnam,VNM,VN,Vietnam,VNM,Nam Định,20.420031,106.200019,243186,243186,false,false,6,5,6,,Q33682,1573517
+1159146339,Vinh,Vinh,Vinh,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Nghệ An,18.699981,105.679999,593645,435208,false,false,6,5,6,Asia/Ho_Chi_Minh,Q33428,1562798
+1159146341,Đồng Hới,Đồng Hới,Dong Hoi,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Quảng Bình,17.483337,106.600046,189265,31040,false,false,6,5,6,Asia/Ho_Chi_Minh,Q1877,1582886
 1159146343,Lobamba,Lobamba,Lobamba,,Admin-0 capital alt,false,Legislative and,eSwatini,SWZ,SZ,eSwatini,SWZ,Manzini,-26.466668,31.199997,9782,4557,false,false,6,8,6,Africa/Mbabane,Q101418,935048
 1159146345,La Ceiba,La Ceiba,La Ceiba,,Admin-1 capital,false,,Honduras,HND,HN,Honduras,HND,Atlántida,15.763106,-86.796987,145926,130218,false,false,6,8,6,America/Tegucigalpa,Q916536,3608248
 1159146347,San Pedro Sula,San Pedro Sula,San Pedro Sula,,Admin-1 capital,false,,Honduras,HND,HN,Honduras,HND,Cortés,15.500022,-88.029986,680091,489466,false,false,6,8,6,America/Tegucigalpa,Q274584,3601782
@@ -5470,10 +5470,10 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159147541,Play Ku,Pleiku,Play Ku,Play Cu,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Gia Lai,13.983293,108.000012,142900,114225,false,false,6,5,6,Asia/Ho_Chi_Minh,Q30599,1569684
 1159147543,Nha Trang,Nha Trang,Nha Trang,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Khánh Hòa,12.250039,109.170018,411556,283441,false,false,6,5,6,Asia/Ho_Chi_Minh,Q19491,1572151
 1159147545,Cam Ranh,Cam Ranh,Cam Ranh,,Populated place,false,,Vietnam,VNM,VN,Vietnam,VNM,Khánh Hòa,11.902024,109.220661,146771,23883,false,false,6,5,6,Asia/Ho_Chi_Minh,Q33116,1586350
-1159147547,Qui Nhon,Qui Nhơn,Qui Nhon,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Bình Ð?nh,13.779972,109.180044,805290,280900,false,false,6,5,6,Asia/Ho_Chi_Minh,Q36081,1568574
-1159147549,Hue,Huế,Hue,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Th?a Thiên - Hu?,16.469988,107.580038,950000,340000,false,false,6,5,6,Asia/Ho_Chi_Minh,Q36167,1580240
-1159147551,Biên Hòa,Biên Hòa,Bien Hoa,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Ðông Nam B?,10.970014,106.830058,652646,652646,false,false,6,5,6,Asia/Ho_Chi_Minh,Q19316,1587923
-1159147553,Can Tho,Cần Thơ,Can Tho,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,d?ng b?ng sông C?u Long,10.049993,105.770019,1121000,259598,false,false,6,5,6,Asia/Ho_Chi_Minh,Q216075,1586203
+1159147547,Qui Nhon,Qui Nhơn,Qui Nhon,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Bình Định,13.779972,109.180044,805290,280900,false,false,6,5,6,Asia/Ho_Chi_Minh,Q36081,1568574
+1159147549,Hue,Huế,Hue,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Thừa Thiên - Huế,16.469988,107.580038,950000,340000,false,false,6,5,6,Asia/Ho_Chi_Minh,Q36167,1580240
+1159147551,Biên Hòa,Biên Hòa,Bien Hoa,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Đông Nam Bộ,10.970014,106.830058,652646,652646,false,false,6,5,6,Asia/Ho_Chi_Minh,Q19316,1587923
+1159147553,Can Tho,Cần Thơ,Can Tho,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Đồng bằng sông Cửu Long,10.049993,105.770019,1121000,259598,false,false,6,5,6,Asia/Ho_Chi_Minh,Q216075,1586203
 1159147555,Mansa,Mansa,Mansa,,Admin-1 capital,false,,Zambia,ZMB,ZM,Zambia,ZMB,Luapula,-11.200002,28.890009,42277,20437,false,false,6,6,6,Africa/Lusaka,Q997069,907770
 1159147559,Mpika,Mpika,Mpika,,Populated place,false,,Zambia,ZMB,ZM,Zambia,ZMB,Northern,-11.830042,31.459981,28445,6040,false,false,6,6,6,Africa/Lusaka,Q1004510,905846
 1159147561,Mbala,Mbala,Mbala,,Populated place,false,,Zambia,ZMB,ZM,Zambia,ZMB,Northern,-8.840043,31.370013,20570,16198,false,false,6,6,6,Africa/Lusaka,Q1014108,176146
@@ -6271,8 +6271,8 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159149343,Türkmenabat,Türkmenabat,Turkmenabat,Chardzhev,Admin-1 capital,false,,Turkmenistan,TKM,TM,Turkmenistan,TKM,Chardzhou,39.110002,63.580036,234817,228514,false,false,4,8,5.6,Asia/Ashgabat,Q487684,1219649
 1159149345,Mary,Mary,Mary,,Admin-1 capital,false,,Turkmenistan,TKM,TM,Turkmenistan,TKM,Mary,37.600016,61.833321,178708,114680,false,false,4,8,5.1,Asia/Ashgabat,Q5713,1218667
 1159149347,Andijan,Andijan,Andijon,Andizhan,Admin-1 capital,false,,Uzbekistan,UZB,UZ,Uzbekistan,UZB,Andijon,40.790003,72.339967,650000,323900,false,false,4,6,5.1,Asia/Tashkent,Q487656,1514588
-1159149349,Haiphong,Haiphong,Haiphong,Hai Phnng,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Qu?ng Ninh,20.831952,106.678147,1969000,602695,true,false,4,5,5.6,Asia/Ho_Chi_Minh,Q72818,1581298
-1159149351,Da Nang,Da Nang,Da Nang,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Ðà N?ng,16.060039,108.249971,1000000,887069,false,false,4,5,5.6,Asia/Ho_Chi_Minh,Q25282,1583992
+1159149349,Haiphong,Haiphong,Haiphong,Hai Phnng,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Quảng Ninh,20.831952,106.678147,1969000,602695,true,false,4,5,5.6,Asia/Ho_Chi_Minh,Q72818,1581298
+1159149351,Da Nang,Da Nang,Da Nang,,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Đà Nẵng,16.060039,108.249971,1000000,887069,false,false,4,5,5.6,Asia/Ho_Chi_Minh,Q25282,1583992
 1159149353,Kabwe,Kabwe,Kabwe,,Admin-1 capital,false,,Zambia,ZMB,ZM,Zambia,ZMB,Central,-14.440011,28.449984,188979,188355,false,false,4,6,5.6,Africa/Lusaka,Q216902,916095
 1159149355,Mufulira,Mufulira,Mufulira,,Populated place,false,,Zambia,ZMB,ZM,Zambia,ZMB,Copperbelt,-12.549998,28.259970,153624,120500,false,false,4,6,5.6,Africa/Lusaka,Q636209,905395
 1159149359,Kitwe,Kitwe,Kitwe,,Populated place,false,,Zambia,ZMB,ZM,Zambia,ZMB,Copperbelt,-12.810033,28.220024,404901,400914,false,false,4,6,5.6,Africa/Lusaka,Q239580,911148
@@ -6466,7 +6466,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159149781,Yulin,Yulin,Yulin,"Yulin, Guangxi",Populated place,false,,China,CHN,CN,China,CHN,Guangxi,22.631920,110.148064,1127000,148485,true,false,4,1,5.6,Asia/Chongqing,Q571918,1785781
 1159149783,Bose,Baicheng,Bose,,Populated place,false,,China,CHN,CN,China,CHN,Guangxi,23.899716,106.613327,175282,90603,false,false,4,1,5.6,Asia/Chongqing,Q92381,1816269
 1159149785,Wuzhou,Wuzhou,Wuzhou,,Populated place,false,,China,CHN,CN,China,CHN,Guangxi,23.480026,111.320016,442315,265846,false,false,4,1,5.6,Asia/Chongqing,Q571652,1790840
-1159149787,Liupanshui,Liupanshui,Liupanshui,Lupanshui,Populated place,false,,China,CHN,CN,China,CHN,Guizhou,26.596381,104.831386,1221000,551512,false,false,4,1,5.6,,Q485918,-1123
+1159149787,Liupanshui,Liupanshui,Liupanshui,Lupanshui,Populated place,false,,China,CHN,CN,China,CHN,Guizhou,26.596381,104.831386,1221000,551512,false,false,4,1,5.6,,Q485918,
 1159149791,Quanzhou,Quanzhou,Quanzhou,,Populated place,false,,China,CHN,CN,China,CHN,Fujian,24.901962,118.578041,1463000,184143,true,false,4,1,5.6,Asia/Shanghai,Q68695,1797353
 1159149793,Hefei,Hefei,Hefei,,Admin-1 capital,false,,China,CHN,CN,China,CHN,Anhui,31.851977,117.278068,2035000,1388904,true,false,4,1,5.6,Asia/Shanghai,Q185684,1808722
 1159149795,Suzhou,Suzhou,Suzhou,"Suzhou, Anhui",Populated place,false,,China,CHN,CN,China,CHN,Anhui,33.638057,116.976943,1964000,1964000,true,false,4,1,5.6,Asia/Shanghai,Q360643,1793743
@@ -7117,7 +7117,7 @@ ne_id,name,name_en,name_ascii,name_alt,feature_class,is_national_capital,capital
 1159151245,Detroit,Detroit,Detroit,,Populated place,false,,United States of America,USA,US,United States,USA,Michigan,42.331906,-83.082002,4101000,951270,true,false,2,1,4,America/Detroit,Q12439,4990729
 1159151249,Anchorage,Anchorage,Anchorage,,Populated place,false,,United States of America,USA,US,United States,USA,Alaska,61.219970,-149.900215,260283,243853,false,false,2,1,3,America/Juneau,Q39450,5879400
 1159151251,Hanoi,Hanoi,Hanoi,H,Admin-0 capital,true,,Vietnam,VNM,VN,Vietnam,VNM,Thái Nguyên,21.035273,105.848068,4378000,1431270,true,false,2,5,4,Asia/Ho_Chi_Minh,Q1858,1581130
-1159151253,Ho Chi Minh City,Ho Chi Minh City,Ho Chi Minh City,Th nh Pho Ho Chy Minh,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,H? Chí Minh city,10.781971,106.693081,5314000,3467331,true,false,2,5,4,Asia/Ho_Chi_Minh,Q1854,1566083
+1159151253,Ho Chi Minh City,Ho Chi Minh City,Ho Chi Minh City,Th nh Pho Ho Chy Minh,Admin-1 capital,false,,Vietnam,VNM,VN,Vietnam,VNM,Hồ Chí Minh city,10.781971,106.693081,5314000,3467331,true,false,2,5,4,Asia/Ho_Chi_Minh,Q1854,1566083
 1159151255,Ankara,Ankara,Ankara,,Admin-0 capital,true,,Turkey,TUR,TR,Turkey,TUR,Ankara,39.929184,32.862446,3716000,3307379,true,false,2,5,4,Europe/Istanbul,Q3640,323786
 1159151257,Budapest,Budapest,Budapest,,Admin-0 capital,true,,Hungary,HUN,HU,Hungary,HUN,Budapest,47.501952,19.081375,1679000,1679000,true,true,2,6,4.7,Europe/Budapest,Q1781,3054643
 1159151259,Sanaa,Sanaa,Sanaa,Sana'a',Admin-0 capital,true,,Yemen,YEM,YE,Yemen,YEM,Amanat Al Asimah,15.356679,44.204648,2008000,1835853,true,false,2,6,4,,Q2471,71137

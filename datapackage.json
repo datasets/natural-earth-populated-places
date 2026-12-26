@@ -1,7 +1,7 @@
 {
   "name": "natural-earth-populated-places",
   "title": "Natural Earth Populated Places: World Cities, Capitals and Towns",
-  "description": "7,342 cities and towns, every national capital and many state and provincial capitals, with coordinates, names in 25 other languages, Wikidata and GeoNames IDs and map ranks, from Natural Earth's 1:10m populated places layer (version 5.1.2). Nearly a fifth of the places are in the United States (769) or Russia (585), because Natural Earth picks places for their importance on a map, not their size.",
+  "description": "7,342 cities and towns, every national capital and many state and provincial capitals, with coordinates, names in 24 other languages, Wikidata and GeoNames IDs and map ranks, from Natural Earth's 1:10m populated places layer (version 5.1.2). Nearly a fifth of the places are in the United States (769) or Russia (585), because Natural Earth picks places for their importance on a map, not their size.",
   "status": "enriched",
   "version": "5.1.2",
   "keywords": [
