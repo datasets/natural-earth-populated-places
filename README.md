@@ -1,4 +1,4 @@
-The places a world map labels: 7,342 cities and towns, including nearly every national capital and many state and provincial capitals, each with coordinates, its country and province, its name in 24 other languages, Wikidata and GeoNames IDs, and the ranks mapmakers use to decide which places to show at each zoom level. It is Natural Earth's 1:10m populated places layer (version 5.1.2), the public-domain base data behind countless maps, as plain CSV.
+This world map marks 40 places in Antarctica and only 14 in the Netherlands. It labels 7,342 cities and towns, including nearly every national capital and many state and provincial capitals, each with coordinates, its country and province, its name in 24 other languages, Wikidata and GeoNames IDs, and the ranks mapmakers use to decide which places to show at each zoom level. It is Natural Earth's 1:10m populated places layer (version 5.1.2), the public-domain base data behind countless maps, as plain CSV.
 
 ## What stands out
 
