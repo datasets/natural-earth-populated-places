@@ -164,7 +164,7 @@
           {
             "name": "timezone",
             "type": "string",
-            "description": "IANA time zone, where given. 24 wrong ones are repaired; about 70 others are out of date."
+            "description": "IANA time zone, where given. 23 wrong ones are repaired; about 70 others are out of date."
           },
           {
             "name": "wikidata_id",
