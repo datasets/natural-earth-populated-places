@@ -1,10 +1,10 @@
-The places a world map labels: 7,342 cities and towns, including every national capital and many state and provincial capitals, each with coordinates, its country and province, its name in 24 other languages, Wikidata and GeoNames IDs, and the ranks mapmakers use to decide which places to show at each zoom level. It is Natural Earth's 1:10m populated places layer (version 5.1.2), the public-domain base data behind countless maps, as plain CSV.
+The places a world map labels: 7,342 cities and towns, including nearly every national capital and many state and provincial capitals, each with coordinates, its country and province, its name in 24 other languages, Wikidata and GeoNames IDs, and the ranks mapmakers use to decide which places to show at each zoom level. It is Natural Earth's 1:10m populated places layer (version 5.1.2), the public-domain base data behind countless maps, as plain CSV.
 
 ## What stands out
 
 - **Places are picked for the map, not by size.** Natural Earth favours "regional significance over population census", so sparsely settled countries get many small towns: nearly a fifth of all places are in the United States (769) or Russia (585), ahead of China (400), Brazil (392) and Canada (255).
 - **Almost every place links to Wikidata**: 7,192 of 7,342, so you can join it to much richer data.
-- **It covers 228 countries and territories**, with 200 national capitals and 2,330 state, provincial and regional capitals.
+- **It covers 228 countries and territories**, with 200 places flagged as national capitals and 2,330 state, provincial and regional capitals.
 
 ## Data
 
@@ -21,7 +21,7 @@ To draw a map with fewer labels, keep places with a low `scale_rank` (0 is shown
 - **24 cities mixed up with a namesake are repaired.** Natural Earth gives 23 cities, most of them capitals, the GeoNames number of another place with the same name, and all but Wellington its time zone too: Prague had those of Prague, Oklahoma, and Cardiff those of a suburb in Australia. `geonames_id` and `timezone` now give the right ones, from [GeoNames](https://www.geonames.org/) (CC BY 4.0). Lagos had Athens's time zone. Colombo's population (217,000) is left as it is, but looks like that of Colombo in Brazil.
 - **Some time zones are old.** About 70 others differ from GeoNames today, such as Saratov in Russia (an hour behind) and Odesa in Ukraine (still on Crimea's zone).
 - **Names and capitals are as of May 2022.** Astana appears as Nur-Sultan, and Burundi's capital as Bujumbura, though it moved to Gitega in 2019.
-- **Other source quirks are kept.** The capital flag marks 200 national capitals, while 202 places have the class "Admin-0 capital" (Juba is one with no flag); two places have `pop_min` above `pop_max`. Natural Earth's -99, 0 or -1 "none" values and empty number fields are written as blanks.
+- **Other source quirks are kept.** Nauru has no place at all. The capital flag marks 200 places, among them Hamilton in Bermuda and two or three each in Bolivia, Ivory Coast and South Africa, while 202 places have the class "Admin-0 capital" (Juba, Yangon and Johannesburg have no flag); two places have `pop_min` above `pop_max`. Natural Earth's -99, 0 or -1 "none" values and empty number fields are written as blanks.
 - **Codes are Natural Earth's.** `country_code` is mostly ISO alpha-3 but not always (Kosovo is `KOS`), and borders and capitals follow Natural Earth's default point of view.
 - **Left out:** the source's per-city population series (`POP1950` to `POP2050`). Where checked, its values are the UN's World Urbanization Prospects 2007 figures under the wrong years: after 2005 the columns are one step out, because the UN's 2007 estimate sits in `POP2010` (Tokyo 35.7 million), its 2010 figure in `POP2015`, and so on to its 2025 projection in `POP2050`. Also left out: Natural Earth's LandScan area and bounding-box measures and its per-country point-of-view feature classes. All are in the original shapefile in this repository's `archive/`.
 
